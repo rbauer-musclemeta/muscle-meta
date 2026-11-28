@@ -36,7 +36,14 @@ Same read-only fingerprint query on both projects:
   Production shows the same, plus Postgres 15.8 patches outstanding and
   leaked-password protection off (dev runs Postgres 17).
 
-## Production needs a one-time history repair before these files deploy
+## Production history repair (done 2026-11-28, approved by Randy)
+
+Applied through the Supabase connector as one `update` of
+`supabase_migrations.schema_migrations` (same result as the two commands below;
+the CLI is not available in the cloud session). Production's history now lists
+exactly the first 18 repo files; nothing else in production changed.
+
+### Original instructions
 
 Production recorded the eight post-folder migrations under different version
 numbers from the repo files. Until that is repaired, `supabase db push` would

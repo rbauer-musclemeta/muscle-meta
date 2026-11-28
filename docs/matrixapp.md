@@ -35,10 +35,11 @@ browser ─► muscle-meta.com/app/four-lens/readiness
 | `/app/sign-in` | One sign-in (email link or code) for everything |
 | `/app/<program>/` | Program home: the next step |
 | `/app/four-lens/orientation` → `safety` → `readiness` → `results` → `baseline` → `dashboard` | The Four-Lens journey |
+| `/app/assess/full` → `/app/assess/full/<section>` (safety, profile, p1-c1 … p4-c12, preferences) → `/app/assess/full/results` | Muscle-Meta Matrix™ full assessment (MM_4P_01). Free to every signed-in member; not a program |
 | `/app/no-access?program=<program>` | Signed in, but the account does not include that program |
 | `/app/admin`, `/app/admin/assets`, `/app/admin/members/<id>` | Staff only |
 
-`admin`, `sign-in`, `auth`, `no-access` are reserved and can never be a
+`admin`, `sign-in`, `auth`, `no-access`, `assess` are reserved and can never be a
 program route.
 
 ## The program template

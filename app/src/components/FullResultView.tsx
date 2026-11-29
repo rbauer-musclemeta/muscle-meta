@@ -3,6 +3,7 @@ import { FULL } from '@/lib/assess-form';
 import type { FullResult, ScoreRow } from '@/lib/assess';
 import { CATEGORIES, PILLARS, type CategoryKey } from '@/engine/framework';
 import { ABILITY_COPY } from '@/lib/copy';
+import PillarDiamond from './PillarDiamond';
 
 /* Member-facing 4P result. Every pillar and every category is scored and
    explained to every member (CLAUDE.md, "Gating is REMOVED"). Higher is
@@ -43,10 +44,37 @@ export default function FullResultView({ result: r }: { result: FullResult }) {
       {safetyFlag?.message && <div className="app-note warn" role="note"><p>{safetyFlag.message}</p></div>}
 
       {total && (
-        <div className="app-card app-score">
-          <p className="app-muted">MM™ Health Score · 0 to 100, higher is better</p>
-          <p className="app-score-n">{Number(total.score).toFixed(1)}</p>
-          <Tier label={total.tier_label} />
+        <div className="app-card">
+          <div className="app-matrix">
+            <PillarDiamond
+              total={Number(total.score)}
+              pillars={Object.fromEntries(PILLARS.map(p => [p.code, Number(find('pillar', p.code)?.score ?? 0)]))} />
+            <div>
+              <div className="app-score">
+                <p className="app-muted">MM™ Health Score · 0 to 100, higher is better</p>
+                <p className="app-score-n">{Number(total.score).toFixed(1)}</p>
+                <Tier label={total.tier_label} />
+                <div className="app-tierscale" aria-hidden="true">
+                  {['t5', 't4', 't3', 't2', 't1'].map(t => <span key={t} className={`${t}${TIER_CLASS[total.tier_label] === t ? ' on' : ''}`} />)}
+                </div>
+              </div>
+              <div className="app-pcards" style={{ marginTop: 'var(--s-5)' }}>
+                {PILLARS.map(p => {
+                  const ps = find('pillar', p.code);
+                  return (
+                    <div key={p.code} className={`app-pcard p${p.id}`}>
+                      <span className="badge" aria-hidden="true">{p.code}</span>
+                      <span>
+                        <span className="name">{p.name}</span>
+                        <div className={`app-bar p${p.id}`}><i style={{ width: `${ps?.score ?? 0}%` }} /></div>
+                      </span>
+                      <span className="n">{ps ? Math.round(Number(ps.score)) : '—'}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
         </div>
       )}
 

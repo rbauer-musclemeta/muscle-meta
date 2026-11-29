@@ -42,6 +42,16 @@ browser ─► muscle-meta.com/app/four-lens/readiness
 `admin`, `sign-in`, `auth`, `no-access`, `assess` are reserved and can never be a
 program route.
 
+## How the full assessment result is shown (decided by Randy, 2026-11-29)
+
+- The radar diamond (`app/src/components/PillarDiamond.tsx`) shows the four
+  pillars only: E / N / R / B at the canonical angles, the MM™ Health Score in
+  the centre. Categories are never plotted on it.
+- The 12 categories are shown under it, grouped by pillar, each with its score
+  and a horizontal bar. That is the initial category display.
+- Later, not yet built: draw-in animation, and an overlay of the previous
+  result once a member reassesses.
+
 ## The program template
 
 `app/src/programs/registry.ts` lists every program. One entry per program:

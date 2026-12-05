@@ -4,12 +4,15 @@ description: Ten plain questions a physical therapist uses to spot whether your 
 date: 2026-12-05
 updated: ''
 draft: true
-featured: false
+featured: true
 newsletter: true
 pillar: balance-brain-health
 categories:
   - P4-C12
   - P4-C11
+image: ''
+image_alt: ''
+related_tool: null
 keywords:
   - how do I know if I am losing neuroplasticity
   - signs of losing neuroplasticity
@@ -21,19 +24,19 @@ references:
   - claim: In stroke rehabilitation, learning is judged by retention rather than same-day performance; practice matched to the learner and made progressively harder gives better learning; under-use of a weaker limb (learned non-use) can lose function. The evidence is from stroke rehab; applying the non-use finding to everyday guarded habits is a bridge.
     grade: Established
     pmid: '31920570'
-    citation: 'Maier M, Ballester BR, Verschure PFMJ. Principles of neurorehabilitation after stroke based on motor learning and brain plasticity mechanisms. Front Syst Neurosci. 2019;13:74.'
+    citation: Maier M, Ballester BR, Verschure PFMJ. Principles of neurorehabilitation after stroke based on motor learning and brain plasticity mechanisms. Front Syst Neurosci. 2019;13:74.
     url: ''
   - claim: Newly learned information is consolidated during sleep, and age-related changes in sleep can disrupt this. This is a narrative review drawn mainly from neuroimaging studies, so the link to day-to-day poor sleep is a bridge.
     grade: Promising
     pmid: '37586942'
     citation: 'Hamel A, Mary A, Rauchs G. Sleep and memory consolidation in aging: a neuroimaging perspective. Rev Neurol (Paris). 2023;179(7):658-666.'
     url: ''
-  - claim: 'Sudden numbness or weakness, confusion or trouble speaking, vision problems, trouble walking or loss of balance, and a sudden severe headache are signs of stroke; call 911 right away, note when symptoms started, and do not drive yourself.'
+  - claim: Sudden numbness or weakness, confusion or trouble speaking, vision problems, trouble walking or loss of balance, and a sudden severe headache are signs of stroke; call 911 right away, note when symptoms started, and do not drive yourself.
     grade: Established
     pmid: ''
     citation: Centers for Disease Control and Prevention. Signs and symptoms of stroke.
     url: https://www.cdc.gov/stroke/signs-symptoms/index.html
-  - claim: 'Across 133 systematic reviews (2,724 trials, 258,279 participants), exercise improved general cognition, memory and executive function, including in adults and older adults; memory and executive function gains were larger in children and adolescents, and low and moderate intensity effects were generally larger.'
+  - claim: Across 133 systematic reviews (2,724 trials, 258,279 participants), exercise improved general cognition, memory and executive function, including in adults and older adults; memory and executive function gains were larger in children and adolescents, and low and moderate intensity effects were generally larger.
     grade: Established
     pmid: '40049759'
     citation: 'Singh B, et al. Effectiveness of exercise for improving cognition, memory and executive function: a systematic umbrella review and meta-meta-analysis. Br J Sports Med. 2025;59(12):866-876.'

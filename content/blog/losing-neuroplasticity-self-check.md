@@ -66,6 +66,8 @@ These are educational prompts, not a test. There is no score and no diagnosis he
 
 ## Can you measure neuroplasticity at home?
 
+![Diagram of practice turning into lasting change: learning, retention and transfer in a loop that gets a little harder each week, supported by strength work, aerobic exercise and regular sleep.](/assets/blog/neuroplasticity-practice-diagram.png "Neuroplasticity Practice")
+
 No. You cannot see brain rewiring at home. You can track what it produces, and in rehab research the lasting result of practice is judged by what sticks, not by how you did on the day [1]. Track three things:
 
 - **Learning:** how many tries a new skill takes

@@ -81,7 +81,7 @@ Watch for slow, gradual changes in learning, memory, and practice. If you answer
 
 ## When it is not a neuroplasticity question
 
-Some changes are an emergency, not a slow trend. Call 911 right away if you or someone near you has any of these suddenly [3]:
+Some changes are an emergency, not a slow trend. Call 911 right away [3] if you or someone near you has any of these suddenly:
 
 - Numbness or weakness in the face, arm, or leg, often on one side
 - Confusion, trouble speaking, or trouble understanding others

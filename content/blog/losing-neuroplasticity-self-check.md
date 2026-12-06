@@ -128,4 +128,4 @@ The strength, aerobic, and sleep targets come from general adult health guidelin
 
 The Brain Adaptation Readiness Check is a short self-check across the four Muscle-Meta pillars that shows you where to start.
 
-**PLACEHOLDER (remove before publishing):** "Take the free Readiness Check" button goes here once the check has a live page.
+<p class="mm-article-cta"><a class="mmm-btn mmm-btn-primary" href="/tools/brain-readiness-check/">Take the free Readiness Check</a></p>

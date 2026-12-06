@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain Adaptation Readiness Check | Muscle-Meta Matrix™</title>
+<meta name="description" content="A 5-minute Muscle-Meta Matrix self-check for adults 45+. Find the pillar that is holding back your brain's ability to learn, adapt, and recover.">
+<link rel="canonical" href="https://muscle-meta.com/tools/brain-readiness-check/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="Muscle-Meta Matrix">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brain Adaptation Readiness Check">
+<meta property="og:description" content="A 5-minute self-check for adults 45+ that shows which Muscle-Meta pillar to start with to support your brain's ability to learn, adapt, and recover.">
+<meta property="og:url" content="https://muscle-meta.com/tools/brain-readiness-check/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,500;1,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/mm.css">
+<style>
+/* Tokens come from /assets/mm.css. This block is page layout only. */
+
+
+/* ---------- Page base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); font-weight: var(--fw-bold); letter-spacing: -0.01em; margin: 0; }
+p { margin: 0; }
+a { color: var(--teal-dark); }
+a:hover { color: var(--gold-dark); }
+button, input, select { font-family: var(--font-body); font-size: 18px; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+
+.grain::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: 0.018;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  mix-blend-mode: multiply;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 var(--s-5); position: relative; z-index: 2; }
+
+/* ---------- Header ---------- */
+.top {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(247, 246, 243, 0.82);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+[hidden] { display: none !important; }
+.top .top-row { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); padding-top: 14px; padding-bottom: 14px; }
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--ink); letter-spacing: -0.01em; }
+.brand span { color: var(--teal); }
+.step-count { font-size: 15px; color: var(--ink-muted); font-weight: 500; }
+
+.progress { height: 6px; background: var(--border); border-radius: 999px; overflow: hidden; margin-top: 2px; }
+.progress > div { height: 100%; width: 0; background: linear-gradient(90deg, var(--teal), var(--teal-light)); border-radius: 999px; transition: width var(--dur-slow) var(--ease-out); }
+.progress-row { padding-bottom: 12px; }
+.progress-labels { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-muted); margin-top: 6px; }
+.progress-labels span.on { color: var(--teal-dark); font-weight: 600; }
+
+/* ---------- Screens ---------- */
+main { padding: var(--s-7) 0 var(--s-8); }
+.screen { display: none; }
+.screen.active { display: block; animation: rise var(--dur-slow) var(--ease-out); }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-dark); margin-bottom: var(--s-3); }
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-radius: 999px;
+  background: var(--teal-muted); color: var(--teal-dark);
+  font-size: 13px; font-weight: 600; letter-spacing: 0.04em;
+}
+h1.title { font-size: 52px; line-height: 1.06; margin: var(--s-4) 0 var(--s-4); }
+h1.title em { font-style: italic; font-weight: 600; color: var(--teal); }
+h2.section-title { font-size: 40px; line-height: 1.1; margin-bottom: var(--s-3); }
+h3 { font-size: 28px; line-height: 1.2; }
+.lede { font-size: 20px; line-height: 1.6; color: var(--ink-soft); }
+.muted { color: var(--ink-muted); }
+.small { font-size: 16px; }
+
+.card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-3); padding: var(--s-5); box-shadow: var(--shadow-sm); }
+.stack > * + * { margin-top: var(--s-4); }
+.stack-lg > * + * { margin-top: var(--s-6); }
+
+.isnot { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+.isnot .card { padding: var(--s-4) var(--s-5); }
+.isnot strong { display: block; color: var(--ink); font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
+
+.pillar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+.pillar-card { border-left: 4px solid var(--pc); }
+.pillar-card .ph { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.pillar-card .role { font-family: var(--font-display); font-style: italic; font-weight: 700; font-size: 24px; color: var(--ink); }
+.pillar-card .pname { font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pt); }
+.pillar-card p { font-size: 16px; }
+
+.rule { background: var(--ink); color: var(--white); border-radius: var(--r-3); padding: var(--s-5) var(--s-6); }
+.rule .eyebrow { color: var(--gold); }
+.rule p { color: var(--border-soft); font-family: var(--font-display); font-size: 25px; line-height: 1.35; font-weight: 600; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 14px 30px;
+  font-size: 18px; font-weight: 600; letter-spacing: 0.01em; line-height: 1.1;
+  border-radius: 999px; border: 1.5px solid transparent; cursor: pointer;
+  transition: all var(--dur-base) var(--ease-out); text-decoration: none;
+}
+.btn-primary { background: var(--teal); color: var(--white); box-shadow: var(--shadow-sm); }
+.btn-primary:hover { background: var(--ink); color: var(--white); border-color: var(--gold); box-shadow: var(--shadow-gold); transform: translateY(-1px); }
+.btn-primary[disabled] { background: var(--ink-faint); color: var(--white); cursor: not-allowed; box-shadow: none; transform: none; border-color: transparent; }
+.btn-ghost { background: var(--white); color: var(--ink); border-color: var(--border); }
+.btn-ghost:hover { border-color: var(--teal); color: var(--teal-dark); background: var(--teal-tint); }
+.btn-gold { background: var(--gold); color: var(--ink); box-shadow: var(--shadow-gold); }
+.btn-gold:hover { background: var(--gold-dark); color: var(--white); }
+.nav-row { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); margin-top: var(--s-6); flex-wrap: wrap; }
+.hint { font-size: 16px; color: var(--ink-muted); }
+
+/* ---------- Safety ---------- */
+.safety-item {
+  display: flex; gap: var(--s-4); align-items: flex-start;
+  background: var(--white); border: 1.5px solid var(--border); border-radius: var(--r-3);
+  padding: var(--s-4) var(--s-5); cursor: pointer; transition: border-color var(--dur-fast), background var(--dur-fast);
+}
+.safety-item:hover { border-color: var(--teal-light); }
+.safety-item input { width: 26px; height: 26px; margin-top: 3px; flex-shrink: 0; accent-color: var(--teal); cursor: pointer; }
+.safety-item.checked { border-color: var(--teal); background: var(--teal-tint); }
+.safety-item .sx { font-size: 17px; }
+.safety-item .sx strong { color: var(--ink); }
+.safety-none.checked { border-color: var(--teal); background: var(--teal-muted); }
+
+.stop-card { border-radius: var(--r-4); padding: var(--s-6); }
+.stop-urgent { background: var(--tier-5-muted); border: 2px solid var(--tier-5); }
+.stop-urgent h2 { color: var(--tier-5); font-size: 44px; }
+.stop-urgent .big { font-family: var(--font-display); font-size: 34px; font-weight: 700; color: var(--tier-5); line-height: 1.2; }
+.stop-referral { background: var(--white); border: 1.5px solid var(--border); border-left: 5px solid var(--ink); }
+.action-list { list-style: none; padding: 0; margin: 0; }
+.action-list li { padding: var(--s-4) 0; border-top: 1px solid var(--border); }
+.action-list li:first-child { border-top: 0; padding-top: 0; }
+.action-list .if { font-size: 16px; color: var(--ink-muted); }
+.action-list .then { font-weight: 600; color: var(--ink); font-size: 19px; margin-top: 4px; }
+.note-therapist { background: var(--gold-muted); border: 1px solid var(--gold); border-radius: var(--r-3); padding: var(--s-4) var(--s-5); font-size: 17px; color: var(--ink); }
+
+/* ---------- Questions ---------- */
+.pillar-head { display: flex; align-items: center; gap: 14px; margin-bottom: var(--s-2); }
+.pillar-head .icon { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--pm); flex-shrink: 0; }
+.pillar-head .eyebrow { margin: 0; color: var(--pt); }
+.q { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-3); padding: var(--s-5); box-shadow: var(--shadow-xs); }
+.q.answered { border-color: var(--pc); }
+.q .qnum { font-size: 14px; font-weight: 600; color: var(--ink-muted); letter-spacing: 0.08em; text-transform: uppercase; }
+.q .qtext { font-size: 21px; line-height: 1.45; color: var(--ink); font-weight: 500; margin: 6px 0 var(--s-3); }
+.q .qtext sup { font-size: 12px; color: var(--ink-muted); font-weight: 500; }
+.counts summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+  font-size: 16px; font-weight: 600; color: var(--teal-dark); min-height: 44px; padding: 4px 0;
+}
+.counts summary::-webkit-details-marker { display: none; }
+.counts summary::before { content: "+"; display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--teal); font-weight: 700; line-height: 1; }
+.counts[open] summary::before { content: "\2212"; }
+.counts .cbody { background: var(--teal-tint); border-radius: var(--r-2); padding: var(--s-3) var(--s-4); font-size: 17px; margin-bottom: var(--s-3); }
+.opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-2); margin-top: var(--s-2); }
+.opt { position: relative; }
+.opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opt label {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  min-height: 64px; padding: 10px 8px; border: 1.5px solid var(--border); border-radius: var(--r-2);
+  background: var(--surface-tint); cursor: pointer; font-size: 17px; font-weight: 500; color: var(--ink); line-height: 1.25;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+.opt label .pts { font-size: 13px; color: var(--ink-muted); font-weight: 500; margin-top: 3px; }
+.opt label:hover { border-color: var(--pc); }
+.opt input:focus-visible + label { outline: 3px solid var(--gold); outline-offset: 2px; }
+.opt input:checked + label { background: var(--pm); border-color: var(--pc); box-shadow: inset 0 0 0 1px var(--pc); font-weight: 600; }
+.opt input:checked + label .pts { color: var(--ink-soft); }
+.pillar-subtotal { display: flex; justify-content: space-between; align-items: center; padding: var(--s-4) var(--s-5); background: var(--white); border: 1px dashed var(--border); border-radius: var(--r-3); font-weight: 600; color: var(--ink); }
+.pillar-subtotal b { font-family: var(--font-display); font-size: 30px; }
+
+/* ---------- Results ---------- */
+.result-hero { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-4); padding: var(--s-6); box-shadow: var(--shadow-md); }
+.total-row { display: flex; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; margin: var(--s-2) 0 var(--s-3); }
+.total-num { font-family: var(--font-display); font-size: 76px; font-weight: 700; color: var(--ink); line-height: 1; }
+.total-of { font-size: 22px; color: var(--ink-muted); font-weight: 500; }
+.band-name { font-family: var(--font-display); font-size: 32px; font-weight: 700; color: var(--teal-dark); line-height: 1.15; }
+.bars { margin-top: var(--s-5); }
+.bar-row { display: grid; grid-template-columns: 1fr auto; gap: 6px var(--s-3); align-items: center; padding: var(--s-3) 0; border-top: 1px solid var(--border-soft); }
+.bar-row:first-child { border-top: 0; }
+.bar-row .bn { font-weight: 600; color: var(--ink); font-size: 18px; display: flex; align-items: center; gap: 10px; }
+.bar-row .bn .role { font-family: var(--font-display); font-style: italic; color: var(--ink-muted); font-weight: 600; font-size: 19px; }
+.bar-row .bs { font-family: var(--font-display); font-weight: 700; font-size: 26px; color: var(--ink); text-align: right; }
+.bar-row .bs small { font-family: var(--font-body); font-size: 15px; color: var(--ink-muted); font-weight: 500; }
+.bar-track { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.bar-track i { height: 12px; border-radius: 3px; background: var(--border); }
+.bar-track i.on { background: var(--pc); }
+.zone { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; }
+.zone::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.zone-ready { background: var(--teal-muted); color: var(--teal-dark); }
+.zone-building { background: var(--gold-muted); color: var(--ink); border: 1px solid var(--gold-light); }
+.zone-priority { background: var(--ink); color: var(--white); }
+.zone-note { grid-column: 1 / -1; font-size: 16px; color: var(--ink-soft); }
+
+.tie-box { background: var(--gold-muted); border: 1px solid var(--gold); border-radius: var(--r-3); padding: var(--s-5); }
+.tie-btns { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-3); }
+
+.plan { border-radius: var(--r-4); padding: var(--s-6); background: var(--white); border: 2px solid var(--pc); box-shadow: var(--shadow-lg); }
+.plan .eyebrow { color: var(--pt); }
+.plan ul { margin: var(--s-3) 0 0; padding-left: 0; list-style: none; }
+.plan li { position: relative; padding: 10px 0 10px 34px; border-top: 1px solid var(--border-soft); font-size: 18px; }
+.plan li:first-child { border-top: 0; }
+.plan li::before { content: ""; position: absolute; left: 4px; top: 18px; width: 14px; height: 14px; border-radius: 4px; border: 2px solid var(--pc); }
+.plan .why { margin-top: var(--s-4); background: var(--pm); border-radius: var(--r-2); padding: var(--s-3) var(--s-4); font-size: 17px; color: var(--ink); }
+.plan .why b { color: var(--ink); }
+
+.field { margin-top: var(--s-4); }
+.field label { display: block; font-weight: 600; color: var(--ink); margin-bottom: 6px; font-size: 17px; }
+.field select, .field input[type=text] {
+  width: 100%; min-height: 52px; padding: 10px 14px; border: 1.5px solid var(--border); border-radius: var(--r-2);
+  background: var(--white); color: var(--ink); font-size: 18px;
+}
+.field select:focus, .field input[type=text]:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 3px var(--teal-muted); }
+.field .other { margin-top: var(--s-2); }
+.skill-echo { margin-top: var(--s-3); font-size: 17px; color: var(--ink); background: var(--green-muted); border-radius: var(--r-2); padding: var(--s-3) var(--s-4); }
+
+.more details { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-3); margin-top: var(--s-3); }
+.more summary { cursor: pointer; padding: var(--s-4) var(--s-5); font-weight: 600; color: var(--ink); min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "+"; font-size: 24px; color: var(--teal-dark); }
+.more details[open] summary::after { content: "\2212"; }
+.more .dbody { padding: 0 var(--s-5) var(--s-5); }
+.more .dbody ul { margin: 0; padding-left: 22px; }
+.more .dbody li { margin: 6px 0; }
+
+.recheck ol { margin: var(--s-3) 0 0; padding-left: 26px; }
+.recheck li { margin: 8px 0; }
+.date-chip { display: inline-block; font-weight: 700; color: var(--teal-dark); }
+.prev { background: var(--teal-tint); border: 1px solid var(--teal-muted); border-radius: var(--r-3); padding: var(--s-4) var(--s-5); font-size: 17px; }
+
+.cta-band { background: var(--ink); border-radius: var(--r-4); padding: var(--s-7) var(--s-6); text-align: center; color: var(--white); position: relative; overflow: hidden; }
+.cta-band h3 { color: var(--white); font-size: 34px; margin-bottom: var(--s-3); }
+.cta-band p { color: var(--ink-faint); max-width: 520px; margin: 0 auto var(--s-5); }
+
+.actions-row { display: flex; gap: var(--s-3); flex-wrap: wrap; }
+
+footer { border-top: 1px solid var(--border); padding: var(--s-6) 0 var(--s-8); font-size: 15px; color: var(--ink-muted); position: relative; z-index: 2; }
+footer .sig { color: var(--ink); font-weight: 600; margin-bottom: var(--s-3); }
+footer .disc { margin-bottom: var(--s-4); }
+footer details summary { cursor: pointer; font-weight: 600; color: var(--teal-dark); min-height: 44px; display: inline-flex; align-items: center; }
+footer ol { padding-left: 22px; margin: var(--s-2) 0 0; }
+footer ol li { margin: 6px 0; font-size: 14px; line-height: 1.5; }
+footer a { word-break: break-word; }
+footer .legal { margin-top: var(--s-5); font-size: 15px; }
+footer .legal a { display: inline-block; min-height: 44px; line-height: 44px; }
+a.brand { text-decoration: none; }
+
+@media (max-width: 768px) {
+  html, body { font-size: 17px; }
+  h1.title { font-size: 40px; }
+  h2.section-title { font-size: 32px; }
+  .isnot, .pillar-grid { grid-template-columns: 1fr; }
+  .opts { grid-template-columns: 1fr; }
+  .opt label { flex-direction: row; justify-content: space-between; min-height: 56px; padding: 10px 16px; text-align: left; }
+  .opt label .pts { margin-top: 0; }
+  .total-num { font-size: 64px; }
+  .result-hero, .plan, .stop-card { padding: var(--s-5); }
+  .rule p { font-size: 22px; }
+  .progress-labels span:not(.on) { display: none; }
+  .progress-labels { justify-content: flex-start; }
+  .nav-row .btn { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media print {
+  .top, .nav-row, .no-print, .cta-band { display: none !important; }
+  .grain::before { display: none; }
+  body { background: var(--white); font-size: 13px; }
+  .screen { display: none !important; }
+  #screen-results { display: block !important; }
+  .result-hero, .plan, .card { box-shadow: none; }
+  .more details { display: none; }
+  main { padding: 0; }
+}
+</style>
+</head>
+<body class="grain">
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/">Muscle-Meta <span>Matrix™</span></a>
+    <div class="step-count" id="stepCount" aria-live="polite"></div>
+  </div>
+  <div class="wrap progress-row" id="progressRow" hidden>
+    <div class="progress" role="progressbar" aria-label="Progress through the check" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><div id="progressFill"></div></div>
+    <div class="progress-labels" id="progressLabels">
+      <span>Safety</span><span>Exercise</span><span>Nutrition</span><span>Recovery</span><span>Balance</span><span>Results</span>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <!-- ============ 0. INTRO ============ -->
+  <section class="screen active" id="screen-intro" aria-labelledby="introTitle">
+    <span class="badge">Muscle-Meta Matrix™ · Self-check · Adults 45+</span>
+    <h1 class="title" id="introTitle">Brain Adaptation <em>Readiness</em> Check</h1>
+    <p class="lede">Find the pillar that is holding back your brain's ability to learn, adapt, and recover. It takes about 5 minutes.</p>
+
+    <div class="stack-lg" style="margin-top: var(--s-6);">
+      <div class="stack">
+        <div class="eyebrow">What this check does</div>
+        <p>Neuroplasticity is your nervous system's ability to change its connections with practice. It works at every age, including after a stroke, injury, or surgery.<sup class="muted small">1, 2</sup></p>
+        <p>You cannot measure brain rewiring at home. You can measure the conditions that support it. This check scores those conditions across the four Muscle-Meta pillars and shows you where to start.</p>
+        <div class="isnot">
+          <div class="card"><strong>It is</strong>a starting point for building a plan</div>
+          <div class="card"><strong>It is not</strong>a medical test, a memory test, or a diagnosis</div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div class="eyebrow">How the four pillars support brain adaptation</div>
+        <div class="pillar-grid" id="introPillars"></div>
+      </div>
+
+      <div class="rule">
+        <div class="eyebrow">The Muscle-Meta rule for brain adaptation</div>
+        <p>Exercise and metabolic health set the stage. Practice tells the brain what to learn. Recovery locks it in.</p>
+      </div>
+    </div>
+
+    <div class="nav-row">
+      <span class="hint">Safety questions first, then 12 short statements.</span>
+      <button class="btn btn-primary" type="button" data-go="safety">Start the check</button>
+    </div>
+  </section>
+
+  <!-- ============ 1. SAFETY ============ -->
+  <section class="screen" id="screen-safety" aria-labelledby="safetyTitle">
+    <div class="eyebrow">Step 1 · Answer first</div>
+    <h2 class="section-title" id="safetyTitle">Safety screen</h2>
+    <p class="lede">Check any that are true for you right now. If none apply, choose the last box.</p>
+    <div class="stack" style="margin-top: var(--s-5);" id="safetyList"></div>
+    <div class="nav-row">
+      <button class="btn btn-ghost" type="button" data-go="intro">Back</button>
+      <button class="btn btn-primary" type="button" id="safetyNext" disabled>Continue</button>
+    </div>
+  </section>
+
+  <!-- ============ STOP: emergency ============ -->
+  <section class="screen" id="screen-stop911" aria-labelledby="stop911Title" role="alert">
+    <div class="stop-card stop-urgent stack">
+      <div class="eyebrow" style="color:var(--tier-5);">Stop here</div>
+      <h2 id="stop911Title">Call 911 now.</h2>
+      <p class="big">These can be signs of stroke.</p>
+      <p style="color: var(--ink); font-size: 19px;">Sudden numbness or weakness on one side, confusion, trouble speaking or seeing, loss of balance, or a severe headache with no known cause need emergency care right away. Do not wait to see if it passes.<sup class="small">6</sup></p>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-ghost" type="button" data-go="safety">Back to the safety screen</button>
+    </div>
+  </section>
+
+  <!-- ============ STOP: referral ============ -->
+  <section class="screen" id="screen-stop" aria-labelledby="stopTitle">
+    <div class="stop-card stop-referral stack">
+      <div class="eyebrow eyebrow-ink" style="color: var(--ink);">Stop here for now</div>
+      <h2 class="section-title" id="stopTitle">Follow the action for what you checked</h2>
+      <p>Based on your answers, the right next step is a conversation with your clinician, not a score.</p>
+      <ul class="action-list" id="stopActions"></ul>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-ghost" type="button" data-go="safety">Back to the safety screen</button>
+    </div>
+  </section>
+
+  <!-- ============ 2-5. PILLAR SCREENS (built by script) ============ -->
+  <div id="pillarScreens"></div>
+
+  <!-- ============ 6. RESULTS ============ -->
+  <section class="screen" id="screen-results" aria-labelledby="resultsTitle">
+    <div class="stack-lg">
+
+      <div class="note-therapist" id="therapistBanner" hidden>
+        <b>You told us you had a stroke, brain injury, or surgery in the past 3 months, or are in therapy now.</b> Use these results for insight, and follow your therapist's plan first.
+      </div>
+
+      <div class="result-hero">
+        <div class="eyebrow">Step 3 · Your results</div>
+        <h2 class="section-title" id="resultsTitle">Your scorecard</h2>
+        <div class="total-row"><span class="total-num" id="totalNum">0</span><span class="total-of">out of 24</span></div>
+        <div class="band-name" id="bandName"></div>
+        <p id="bandCopy" style="margin-top: 6px;"></p>
+        <div class="bars" id="bars"></div>
+        <p class="small muted" style="margin-top: var(--s-4);">Pillar zones: <b>5 to 6</b> Ready · <b>3 to 4</b> Building · <b>0 to 2</b> Priority. These are practical cut points to help you choose where to start, not a risk score or a diagnosis.</p>
+      </div>
+
+      <div class="prev no-print" id="prevBox" hidden></div>
+
+      <div id="tieBox" class="tie-box" hidden></div>
+
+      <div id="planWrap" class="stack" hidden>
+        <div class="eyebrow">Step 4 · Your start-here plan</div>
+        <p>Follow the plan for your lowest pillar for 2 weeks. Then add the next one.</p>
+        <div id="planCard"></div>
+        <p class="small muted">Safety note: Start below your limit and progress slowly. If you are recovering from a stroke, brain injury, or surgery, use your therapist's plan.</p>
+      </div>
+
+      <div class="more no-print" id="otherPlans"></div>
+
+      <div class="card recheck stack">
+        <div class="eyebrow">Step 5 · Re-check in 4 weeks</div>
+        <h3>Retake the check around <span class="date-chip" id="recheckDate"></span></h3>
+        <p>Then ask yourself these 5 questions about progress:</p>
+        <ol>
+          <li>Can I do my target skill the next day without starting over?</li>
+          <li>Do I need fewer cues, or less support from a rail or cane?</li>
+          <li>Can I do it while talking, or somewhere new?</li>
+          <li>Can I handle a slightly harder version than last week?</li>
+          <li>Am I doing something I had stopped doing?</li>
+        </ol>
+        <p><b>More "yes" answers over time are the signs that matter.</b></p>
+        <div class="actions-row no-print" style="margin-top: var(--s-4);">
+          <button class="btn btn-ghost" type="button" id="printBtn">Print or save my results</button>
+          <button class="btn btn-ghost" type="button" id="retakeBtn">Retake the check</button>
+        </div>
+        <p class="small muted no-print">Your answers stay on this device. Nothing is sent anywhere.</p>
+      </div>
+
+      <div class="cta-band">
+        <div class="eyebrow" style="color: var(--gold);">Your next step</div>
+        <h3>Your brain is not done changing.</h3>
+        <p>A stronger body, steady fuel, and good recovery give it what it needs to keep adapting. Your lowest pillar is the place to start.</p>
+        <!-- PLACEHOLDER: Randy to supply the course or membership URL -->
+        <a class="btn btn-gold" href="#" id="exploreBtn">Explore the Muscle-Meta Matrix</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="sig">Created by Randy Bauer, PT · Founder, Muscle-Meta Matrix™</p>
+    <p class="disc"><b>Disclaimer:</b> This check is for education only and is not a validated clinical tool. It does not diagnose any condition. Talk with your doctor or physical therapist before starting a new exercise program, especially if you have a health condition.</p>
+    <details>
+      <summary>References</summary>
+      <ol>
+        <li>Singh B, et al. Effectiveness of exercise for improving cognition, memory and executive function: a systematic umbrella review and meta-meta-analysis. Br J Sports Med. 2025;59(12):866-876. PMID: 40049759. <a href="https://doi.org/10.1136/bjsports-2024-108589" target="_blank" rel="noopener">doi.org/10.1136/bjsports-2024-108589</a></li>
+        <li>Maier M, Ballester BR, Verschure PFMJ. Principles of neurorehabilitation after stroke based on motor learning and brain plasticity mechanisms. Front Syst Neurosci. 2019;13:74. PMID: 31920570. <a href="https://doi.org/10.3389/fnsys.2019.00074" target="_blank" rel="noopener">doi.org/10.3389/fnsys.2019.00074</a></li>
+        <li>Chow LS, et al. Exerkines in health, resilience and disease. Nat Rev Endocrinol. 2022;18(5):273-289. PMID: 35304603. <a href="https://doi.org/10.1038/s41574-022-00641-2" target="_blank" rel="noopener">doi.org/10.1038/s41574-022-00641-2</a></li>
+        <li>Baker LD, et al. Structured vs self-guided multidomain lifestyle interventions for global cognitive function: the US POINTER randomized clinical trial. JAMA. 2025;334(8):681-691. PMID: 40720610. <a href="https://doi.org/10.1001/jama.2025.12923" target="_blank" rel="noopener">doi.org/10.1001/jama.2025.12923</a></li>
+        <li>Hamel A, Mary A, Rauchs G. Sleep and memory consolidation in aging: a neuroimaging perspective. Rev Neurol (Paris). 2023;179(7):658-666. PMID: 37586942. <a href="https://doi.org/10.1016/j.neurol.2023.08.003" target="_blank" rel="noopener">doi.org/10.1016/j.neurol.2023.08.003</a></li>
+        <li>Centers for Disease Control and Prevention. Signs and symptoms of stroke. <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html" target="_blank" rel="noopener">cdc.gov/stroke/signs-symptoms</a></li>
+        <li>Centers for Disease Control and Prevention. Manage ME/CFS: post-exertional malaise. <a href="https://www.cdc.gov/me-cfs/management/index.html" target="_blank" rel="noopener">cdc.gov/me-cfs/management</a></li>
+        <li>Piercy KL, et al. The Physical Activity Guidelines for Americans. JAMA. 2018;320(19):2020-2028. PMID: 30418471. <a href="https://doi.org/10.1001/jama.2018.14854" target="_blank" rel="noopener">doi.org/10.1001/jama.2018.14854</a></li>
+        <li>Watson NF, et al. Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep. 2015;38(6):843-844. PMID: 26039963. <a href="https://doi.org/10.5665/sleep.4716" target="_blank" rel="noopener">doi.org/10.5665/sleep.4716</a></li>
+      </ol>
+    </details>
+    <p class="legal"><a href="/tools/">More free tools</a> · <a href="/legal/privacy/">Privacy</a> · <a href="/legal/terms/">Terms</a> · <a href="/legal/medical-disclaimer/">Medical disclaimer</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Pillars (canon names and colors) ---------- */
+  var PILLARS = [
+    { id: "E", name: "Exercise & Mobility", role: "Prepare", color: "var(--teal)", text: "var(--teal-dark)", muted: "var(--teal-muted)", icon: "force",
+      roleCopy: "Builds the strength and stamina you need to practice. Working muscle releases exerkines (signal molecules) that reach the brain.", refs: "3",
+      looks: "Strength, aerobic activity, practice capacity" },
+    { id: "N", name: "Nutrition & Metabolism", role: "Fuel", color: "var(--gold)", text: "var(--ink)", muted: "var(--gold-muted)", icon: "cellular",
+      roleCopy: "Blood sugar, blood pressure, and diet shape the brain's operating environment.", refs: "4",
+      looks: "Metabolic numbers, eating pattern" },
+    { id: "R", name: "Recovery & Stress", role: "Consolidate", color: "var(--purple)", text: "var(--purple-dark)", muted: "var(--purple-muted)", icon: "wave",
+      roleCopy: "Sleep helps new learning stick, and that support weakens with age.", refs: "5",
+      looks: "Sleep, readiness, recovery" },
+    { id: "B", name: "Balance & Brain Health", role: "Practice and progress", color: "var(--green)", text: "var(--green-dark)", muted: "var(--green-muted)", icon: "neural",
+      roleCopy: "The brain gets better at what you repeat, as you make it a little harder each time.", refs: "2",
+      looks: "Skill practice, balance, retention" }
+  ];
+
+  /* ---------- Questions (Randy's wording) ---------- */
+  var QUESTIONS = [
+    { n: 1,  p: 0, text: "I can stand up from a chair 5 times in a row without using my arms.",
+      counts: "Use a regular-height chair and stand all the way up each time, without pushing off with your hands. This is a quick self-report, not a timed test." },
+    { n: 2,  p: 0, text: "I do muscle-strengthening work at least 2 days per week.", ref: "8",
+      counts: "Work for your major muscle groups with bands, weights, or your own body weight. Chair rises, carries, and step-ups all count." },
+    { n: 3,  p: 0, text: "I get about 150 minutes of moderate activity per week, such as brisk walking or cycling.", ref: "8",
+      counts: "Moderate means a pace where you can still talk. 150 minutes is about 30 minutes on 5 days, and shorter bouts add up." },
+    { n: 4,  p: 1, text: "I know my recent blood pressure, and it is in the range my clinician wants.",
+      counts: "Count it only if you know a recent reading and your clinician says it is in your target range. If you don't know your number, choose \"No, or rarely.\"" },
+    { n: 5,  p: 1, text: "I know my recent blood sugar (fasting glucose or A1C, a 3-month blood sugar average), and it is in my target range.",
+      counts: "Fasting glucose or A1C from a recent check. If you don't know your number, choose \"No, or rarely.\"" },
+    { n: 6,  p: 1, text: "Most days, I eat protein at each meal plus vegetables, fruit, beans, nuts, or whole grains.",
+      counts: "Think of a typical day. Count it when most meals include a protein food and at least one of the plant foods listed." },
+    { n: 7,  p: 2, text: "I sleep 7 or more hours most nights.", ref: "9",
+      counts: "Your usual sleep, not your best night. 7 or more hours is the general adult sleep target." },
+    { n: 8,  p: 2, text: "I wake up rested enough to exercise or learn something new.",
+      counts: "Rested enough to take on a workout or a new skill without dragging yourself through it." },
+    { n: 9,  p: 2, text: "I bounce back from a hard workout or a stressful day within 1 to 2 days.",
+      counts: "Back to your usual energy and mood within a day or two." },
+    { n: 10, p: 3, text: "I practice a new or challenging skill a few times a week, such as a new exercise, dance, instrument, or game.",
+      counts: "It has to be new or a little hard for you. Repeating something that already feels easy does not count." },
+    { n: 11, p: 3, text: "I can walk while talking, or turn quickly, without feeling unsteady.",
+      counts: "Holding a conversation while you walk, or turning around quickly, without reaching for support or feeling wobbly." },
+    { n: 12, p: 3, text: "When I learn something new, it is still there the next day.",
+      counts: "A new move, name, or sequence you picked up yesterday. Can you still do it or recall it today?" }
+  ];
+
+  var OPTIONS = [
+    { v: 2, label: "Yes, most of the time" },
+    { v: 1, label: "Sometimes" },
+    { v: 0, label: "No, or rarely" }
+  ];
+
+  /* ---------- Safety screen (Randy's wording) ---------- */
+  var SAFETY = [
+    { id: "s1", kind: "911",
+      text: "<strong>Sudden</strong> numbness or weakness on one side, confusion, trouble speaking or seeing, loss of balance, or a severe headache with no known cause." },
+    { id: "s2", kind: "stop",
+      text: "Chest pain, fainting, or severe shortness of breath with activity.",
+      action: "See your doctor before you change your exercise." },
+    { id: "s3", kind: "stop",
+      text: "Symptoms that get worse 12 to 48 hours after even light physical or mental effort (post-exertional malaise, common in long COVID and ME/CFS).",
+      action: "Do not push through. Talk with your clinician about pacing first." },
+    { id: "s4", kind: "continue",
+      text: "A stroke, brain injury, or surgery in the past 3 months, or you are currently in therapy.",
+      action: "Finish the check for insight, but follow your therapist's plan first." },
+    { id: "s5", kind: "stop",
+      text: "Memory problems that are new, getting worse, or affecting daily life.",
+      action: "Book a visit with your doctor." }
+  ];
+
+  /* ---------- Zones and bands (Randy's cut points) ---------- */
+  function zoneFor(s) {
+    if (s >= 5) return { key: "ready", name: "Ready", copy: "This pillar supports adaptation. Keep it going and add challenge." };
+    if (s >= 3) return { key: "building", name: "Building", copy: "It works some of the time. Make it steady." };
+    return { key: "priority", name: "Priority", copy: "This is likely your weakest link. Start here." };
+  }
+  function bandFor(t) {
+    if (t >= 19) return { name: "Strong foundation", copy: "Focus on harder, more varied skill practice." };
+    if (t >= 12) return { name: "Mixed foundation", copy: "Fix your lowest pillar first, then add skill practice." };
+    return { name: "Foundation first", copy: "Start small. Pick one pillar and one habit for the next 2 weeks." };
+  }
+
+  /* ---------- Start-here plans (Randy's wording) ---------- */
+  var PLANS = [
+    { steps: ["Do chair rises, 2 sets of 5 to 10, on 2 days per week",
+              "Walk or cycle 10 minutes most days, building toward 150 minutes per week"],
+      why: "More strength and stamina means more practice before you tire." },
+    { steps: ["Ask your clinician for your blood pressure and A1C, and for your target ranges",
+              "Add protein at each meal and one more plant food per day"],
+      why: "A structured program of exercise, diet, mental challenge, and health checks improved thinking in older adults at risk." },
+    { steps: ["Keep the same wake time every day, and protect 7 or more hours",
+              "Schedule skill practice on rested days, not after a poor night"],
+      why: "Sleep is when new learning is strengthened." },
+    { steps: ["Choose one target skill, such as turning, stepping, reaching, or a new sequence",
+              "Practice 10 minutes most days, and make it a little harder each week",
+              "Check the next day: can you still do it?"],
+      why: "Exercise improves thinking and memory across all ages, and skill practice gives the brain a target.", skill: true }
+  ];
+
+  var SKILL_SUGGESTIONS = ["Turning", "Stepping", "Reaching", "A new sequence"];
+
+  /* ---------- Icons ---------- */
+  function icon(kind, color, size) {
+    size = size || 28;
+    var a = 'viewBox="0 0 32 32" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" style="color:' + color + '" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+    var d = {
+      force: '<path d="M4 22 L12 14 L18 20 L28 10"/><circle cx="12" cy="14" r="1.6" fill="currentColor" stroke="none"/><circle cx="18" cy="20" r="1.6" fill="currentColor" stroke="none"/><path d="M24 10 L28 10 L28 14"/>',
+      cellular: '<path d="M16 4 C10 10 8 14 8 19 C8 24 11.5 28 16 28 C20.5 28 24 24 24 19 C24 14 22 10 16 4 Z"/><path d="M16 12 C13 15 12 17 12 20 C12 23 13.8 25 16 25 C18.2 25 20 23 20 20 C20 17 19 15 16 12 Z" opacity="0.5"/>',
+      wave: '<path d="M3 12 Q8 6 13 12 T23 12 T29 12"/><path d="M3 20 Q8 14 13 20 T23 20 T29 20" opacity="0.6"/><path d="M3 26 Q8 22 13 26 T23 26 T29 26" opacity="0.35"/>',
+      neural: '<circle cx="16" cy="16" r="11"/><path d="M16 5 L16 27 M5 16 L27 16" stroke-dasharray="2 3" opacity="0.5"/><circle cx="16" cy="10" r="1.8" fill="currentColor" stroke="none"/><circle cx="10" cy="20" r="1.8" fill="currentColor" stroke="none"/><circle cx="22" cy="20" r="1.8" fill="currentColor" stroke="none"/><path d="M16 10 L10 20 L22 20 Z" opacity="0.4"/>'
+    };
+    return "<svg " + a + ">" + d[kind] + "</svg>";
+  }
+  function pVars(p) { return "--pc:" + p.color + ";--pt:" + p.text + ";--pm:" + p.muted + ";"; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  /* ---------- State ---------- */
+  var state = { safety: {}, none: false, answers: {}, chosenPillar: null, skill: "", skillOther: "" };
+  var order = ["intro", "safety", "p0", "p1", "p2", "p3", "results"];
+  var current = "intro";
+
+  /* ---------- Build intro pillars ---------- */
+  document.getElementById("introPillars").innerHTML = PILLARS.map(function (p) {
+    return '<div class="card pillar-card" style="' + pVars(p) + '">' +
+      '<div class="ph">' + icon(p.icon, p.color, 30) + '<span class="pname">' + esc(p.name) + '</span></div>' +
+      '<div class="role">' + esc(p.role) + '</div>' +
+      '<p>' + esc(p.roleCopy) + '<sup class="muted"> ' + p.refs + '</sup></p>' +
+      '<p class="muted" style="margin-top:6px;font-size:15px;">This check looks at: ' + esc(p.looks) + '</p></div>';
+  }).join("");
+
+  /* ---------- Build safety list ---------- */
+  var sl = document.getElementById("safetyList");
+  sl.innerHTML = SAFETY.map(function (s) {
+    return '<label class="safety-item" for="' + s.id + '"><input type="checkbox" id="' + s.id + '" data-safety="' + s.id + '"><span class="sx">' + s.text + '</span></label>';
+  }).join("") +
+    '<label class="safety-item safety-none" for="sNone"><input type="checkbox" id="sNone"><span class="sx"><strong>None of these apply to me.</strong></span></label>';
+
+  function syncSafety() {
+    var any = false;
+    SAFETY.forEach(function (s) {
+      var el = document.getElementById(s.id);
+      state.safety[s.id] = el.checked;
+      el.closest(".safety-item").classList.toggle("checked", el.checked);
+      if (el.checked) any = true;
+    });
+    var none = document.getElementById("sNone");
+    if (any && none.checked) none.checked = false;
+    state.none = none.checked;
+    none.closest(".safety-item").classList.toggle("checked", none.checked);
+    document.getElementById("safetyNext").disabled = !(any || state.none);
+  }
+  sl.addEventListener("change", function (e) {
+    if (e.target.id === "sNone" && e.target.checked) {
+      SAFETY.forEach(function (s) { document.getElementById(s.id).checked = false; });
+    }
+    syncSafety();
+  });
+
+  document.getElementById("safetyNext").addEventListener("click", function () {
+    if (state.safety.s1) { show("stop911"); return; }
+    var stops = SAFETY.filter(function (s) { return s.kind === "stop" && state.safety[s.id]; });
+    if (stops.length) {
+      document.getElementById("stopActions").innerHTML = stops.map(function (s) {
+        return '<li><div class="if">You checked: ' + esc(s.text) + '</div><div class="then">' + esc(s.action) + '</div></li>';
+      }).join("");
+      show("stop");
+      return;
+    }
+    show("p0");
+  });
+
+  /* ---------- Build pillar screens ---------- */
+  var ps = document.getElementById("pillarScreens");
+  ps.innerHTML = PILLARS.map(function (p, pi) {
+    var qs = QUESTIONS.filter(function (q) { return q.p === pi; });
+    return '<section class="screen" id="screen-p' + pi + '" style="' + pVars(p) + '" aria-labelledby="pt' + pi + '">' +
+      (pi === 0 ? '<div class="note-therapist" data-therapist hidden style="margin-bottom:var(--s-5);"><b>Finish the check for insight, but follow your therapist\'s plan first.</b></div>' : '') +
+      '<div class="pillar-head"><div class="icon">' + icon(p.icon, p.color, 30) + '</div><div>' +
+      '<div class="eyebrow">Step 2 · Pillar ' + (pi + 1) + ' of 4 · ' + esc(p.role) + '</div>' +
+      '<h2 class="section-title" id="pt' + pi + '" style="margin:0;">' + esc(p.name) + '</h2></div></div>' +
+      '<p class="lede" style="margin: var(--s-3) 0 var(--s-5);">Choose the answer that fits you best for each statement.</p>' +
+      '<div class="stack">' + qs.map(function (q) {
+        return '<fieldset class="q" id="q' + q.n + '" style="border-width:1px;margin:0;min-width:0;">' +
+          '<legend class="qnum" style="padding:0;">Statement ' + q.n + ' of 12</legend>' +
+          '<p class="qtext">' + esc(q.text) + (q.ref ? '<sup> ' + q.ref + '</sup>' : '') + '</p>' +
+          '<details class="counts"><summary>What counts</summary><div class="cbody">' + esc(q.counts) + '</div></details>' +
+          '<div class="opts">' + OPTIONS.map(function (o) {
+            var id = "q" + q.n + "v" + o.v;
+            return '<div class="opt"><input type="radio" name="q' + q.n + '" id="' + id + '" value="' + o.v + '" data-q="' + q.n + '">' +
+              '<label for="' + id + '">' + esc(o.label) + '<span class="pts">' + o.v + (o.v === 1 ? ' point' : ' points') + '</span></label></div>';
+          }).join("") + '</div></fieldset>';
+      }).join("") +
+      '<div class="pillar-subtotal"><span>' + esc(p.name) + ' total</span><span><b id="sub' + pi + '">0</b> <span class="muted">/ 6</span></span></div>' +
+      '</div>' +
+      '<div class="nav-row"><button class="btn btn-ghost" type="button" data-go="' + (pi === 0 ? "safety" : "p" + (pi - 1)) + '">Back</button>' +
+      '<span class="hint" id="left' + pi + '"></span>' +
+      '<button class="btn btn-primary" type="button" id="next' + pi + '" data-go="' + (pi === 3 ? "results" : "p" + (pi + 1)) + '" disabled>' + (pi === 3 ? "See my results" : "Next pillar") + '</button></div>' +
+      '</section>';
+  }).join("");
+
+  function pillarScore(pi) {
+    return QUESTIONS.filter(function (q) { return q.p === pi; }).reduce(function (s, q) { return s + (state.answers[q.n] || 0); }, 0);
+  }
+  function syncPillar(pi) {
+    var qs = QUESTIONS.filter(function (q) { return q.p === pi; });
+    var done = qs.filter(function (q) { return state.answers[q.n] !== undefined; }).length;
+    document.getElementById("sub" + pi).textContent = pillarScore(pi);
+    document.getElementById("next" + pi).disabled = done < qs.length;
+    document.getElementById("left" + pi).textContent = done < qs.length ? (qs.length - done) + " left on this screen" : "";
+    qs.forEach(function (q) { document.getElementById("q" + q.n).classList.toggle("answered", state.answers[q.n] !== undefined); });
+  }
+  ps.addEventListener("change", function (e) {
+    var n = e.target.getAttribute("data-q");
+    if (!n) return;
+    state.answers[n] = parseInt(e.target.value, 10);
+    var q = QUESTIONS[n - 1];
+    syncPillar(q.p);
+  });
+
+  /* ---------- Navigation ---------- */
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-go]");
+    if (!b || b.disabled) return;
+    var to = b.getAttribute("data-go");
+    if (to === "results") { state.chosenPillar = null; renderResults(); }
+    show(to);
+  });
+
+  var LABEL_INDEX = { safety: 0, p0: 1, p1: 2, p2: 3, p3: 4, results: 5 };
+  function show(id) {
+    document.querySelectorAll(".screen").forEach(function (s) { s.classList.remove("active"); });
+    var el = document.getElementById("screen-" + id);
+    el.classList.add("active");
+    current = id;
+    var therapist = !!state.safety.s4;
+    document.querySelectorAll("[data-therapist]").forEach(function (n) { n.hidden = !therapist; });
+    document.getElementById("therapistBanner").hidden = !therapist;
+
+    var row = document.getElementById("progressRow");
+    var idx = LABEL_INDEX[id];
+    var count = document.getElementById("stepCount");
+    if (idx === undefined) {
+      row.hidden = id === "intro";
+      count.textContent = id === "intro" ? "About 5 minutes" : "";
+    } else {
+      row.hidden = false;
+      var pct = Math.round(((idx + 1) / 6) * 100);
+      document.getElementById("progressFill").style.width = pct + "%";
+      row.querySelector(".progress").setAttribute("aria-valuenow", idx + 1);
+      document.querySelectorAll("#progressLabels span").forEach(function (s, i) { s.classList.toggle("on", i === idx); });
+      count.textContent = "Section " + (idx + 1) + " of 6";
+    }
+    window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    var h = el.querySelector("h1, h2");
+    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+  }
+
+  /* ---------- Results ---------- */
+  function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+  function fmt(d) { return d.toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" }); }
+
+  function renderResults() {
+    var scores = PILLARS.map(function (_, i) { return pillarScore(i); });
+    var total = scores.reduce(function (a, b) { return a + b; }, 0);
+    var band = bandFor(total);
+    document.getElementById("totalNum").textContent = total;
+    document.getElementById("bandName").textContent = band.name;
+    document.getElementById("bandCopy").textContent = band.copy;
+
+    var min = Math.min.apply(null, scores);
+    var lowest = scores.map(function (s, i) { return s === min ? i : -1; }).filter(function (i) { return i >= 0; });
+
+    document.getElementById("bars").innerHTML = PILLARS.map(function (p, i) {
+      var z = zoneFor(scores[i]);
+      var cells = "";
+      for (var k = 1; k <= 6; k++) cells += '<i class="' + (k <= scores[i] ? "on" : "") + '"></i>';
+      return '<div class="bar-row" style="' + pVars(p) + '">' +
+        '<div class="bn">' + icon(p.icon, p.color, 24) + esc(p.name) + ' <span class="role">' + esc(p.role) + '</span></div>' +
+        '<div class="bs">' + scores[i] + ' <small>/ 6</small></div>' +
+        '<div class="bar-track" aria-hidden="true">' + cells + '</div>' +
+        '<span class="zone zone-' + z.key + '">' + z.name + (lowest.indexOf(i) >= 0 && lowest.length === 1 ? " · Start here" : "") + '</span>' +
+        '<div class="zone-note">' + esc(z.copy) + '</div></div>';
+    }).join("");
+
+    var tieBox = document.getElementById("tieBox");
+    if (lowest.length === 1) {
+      state.chosenPillar = lowest[0];
+      tieBox.hidden = true;
+    } else if (state.chosenPillar === null || lowest.indexOf(state.chosenPillar) < 0) {
+      state.chosenPillar = null;
+      tieBox.hidden = false;
+      tieBox.innerHTML = '<div class="eyebrow" style="color:var(--ink);">Start with your lowest pillar</div>' +
+        '<h3 style="font-size:26px;">' + (lowest.length === 2 ? "Two" : lowest.length === 3 ? "Three" : "All four") + ' pillars tied at ' + min + '.</h3>' +
+        '<p style="margin-top:6px;">If pillars tie, start with the one you can act on this week. Which one is that for you?</p>' +
+        '<div class="tie-btns">' + lowest.map(function (i) {
+          return '<button type="button" class="btn btn-ghost" data-pick="' + i + '">' + esc(PILLARS[i].name) + '</button>';
+        }).join("") + '</div>';
+    }
+    renderPlan();
+    renderOthers();
+    document.getElementById("recheckDate").textContent = fmt(addDays(new Date(), 28));
+    savePrev(total, scores);
+  }
+
+  document.getElementById("tieBox").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-pick]");
+    if (!b) return;
+    state.chosenPillar = parseInt(b.getAttribute("data-pick"), 10);
+    var tb = document.getElementById("tieBox");
+    tb.innerHTML = '<p><b>You chose ' + esc(PILLARS[state.chosenPillar].name) + '.</b> Your plan is below. <button type="button" class="btn btn-ghost" style="min-height:44px;padding:8px 18px;font-size:16px;margin-left:8px;" id="rechoose">Change</button></p>';
+    renderPlan();
+    renderOthers();
+    document.getElementById("planWrap").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  document.addEventListener("click", function (e) {
+    if (e.target.id === "rechoose") { state.chosenPillar = null; renderResults(); }
+  });
+
+  function skillField() {
+    var opts = '<option value="">Choose a skill</option>' + SKILL_SUGGESTIONS.map(function (s) {
+      return '<option' + (state.skill === s ? " selected" : "") + '>' + esc(s) + '</option>';
+    }).join("") + '<option value="__other"' + (state.skill === "__other" ? " selected" : "") + '>Other (type your own)</option>';
+    return '<div class="field"><label for="skillSel">Your target skill</label>' +
+      '<select id="skillSel">' + opts + '</select>' +
+      '<input type="text" class="other" id="skillOther" placeholder="For example, stepping onto a curb" value="' + esc(state.skillOther) + '"' + (state.skill === "__other" ? "" : " hidden") + '>' +
+      '<div class="skill-echo" id="skillEcho"' + (skillName() ? "" : " hidden") + '>' + skillEchoText() + '</div></div>';
+  }
+  function skillName() { return state.skill === "__other" ? state.skillOther.trim() : state.skill; }
+  function skillEchoText() {
+    var s = skillName();
+    return s ? "<b>" + esc(s) + "</b>: 10 minutes most days, a little harder each week. Tomorrow, check: can you still do it?" : "";
+  }
+
+  function planHTML(i, featured) {
+    var p = PILLARS[i], plan = PLANS[i];
+    return '<div class="' + (featured ? "plan" : "") + '" style="' + pVars(p) + '">' +
+      (featured ? '<div class="eyebrow">Your lowest pillar · ' + esc(p.role) + '</div><h3 style="display:flex;align-items:center;gap:12px;">' + icon(p.icon, p.color, 34) + esc(p.name) + '</h3>' : '') +
+      '<ul>' + plan.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + '</ul>' +
+      (featured && plan.skill ? skillField() : '') +
+      '<div class="why"><b>Why it matters:</b> ' + esc(plan.why) + '</div></div>';
+  }
+  function renderPlan() {
+    var wrap = document.getElementById("planWrap");
+    if (state.chosenPillar === null) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    document.getElementById("planCard").innerHTML = planHTML(state.chosenPillar, true);
+  }
+  function renderOthers() {
+    var box = document.getElementById("otherPlans");
+    var others = PILLARS.map(function (_, i) { return i; }).filter(function (i) { return i !== state.chosenPillar; });
+    box.innerHTML = '<div class="eyebrow">' + (state.chosenPillar === null ? "The four plans" : "Then add the next one") + '</div>' +
+      others.map(function (i) {
+        var p = PILLARS[i], plan = PLANS[i];
+        return '<details style="' + pVars(p) + '"><summary><span style="display:flex;align-items:center;gap:10px;">' + icon(p.icon, p.color, 24) + 'If ' + esc(p.name) + ' is lowest</span></summary>' +
+          '<div class="dbody"><ul>' + plan.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + '</ul>' +
+          '<p class="small" style="margin-top:8px;"><b>Why it matters:</b> ' + esc(plan.why) + '</p></div></details>';
+      }).join("");
+  }
+
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "skillSel") {
+      state.skill = e.target.value;
+      var other = document.getElementById("skillOther");
+      other.hidden = state.skill !== "__other";
+      if (!other.hidden) other.focus();
+      updateEcho();
+    }
+  });
+  document.addEventListener("input", function (e) {
+    if (e.target.id === "skillOther") { state.skillOther = e.target.value; updateEcho(); }
+  });
+  function updateEcho() {
+    var echo = document.getElementById("skillEcho");
+    if (!echo) return;
+    echo.innerHTML = skillEchoText();
+    echo.hidden = !skillName();
+  }
+
+  /* ---------- Local save for the 4-week re-check ---------- */
+  var KEY = "mm-brain-readiness-check";
+  function savePrev(total, scores) {
+    var box = document.getElementById("prevBox");
+    var prev = null;
+    try { prev = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (err) { prev = null; }
+    if (prev && prev.date) {
+      var d = new Date(prev.date);
+      box.hidden = false;
+      box.innerHTML = "<b>Your last check (" + esc(fmt(d)) + "):</b> " + prev.total + " out of 24. " +
+        PILLARS.map(function (p, i) { return esc(p.name) + " " + prev.scores[i]; }).join(" · ") + ".";
+    } else {
+      box.hidden = true;
+    }
+    try {
+      if (!prev || prev.session !== SESSION) {
+        localStorage.setItem(KEY, JSON.stringify({ date: new Date().toISOString(), total: total, scores: scores, session: SESSION, prior: prev }));
+      } else {
+        localStorage.setItem(KEY, JSON.stringify({ date: new Date().toISOString(), total: total, scores: scores, session: SESSION, prior: prev.prior }));
+        if (prev.prior) {
+          var pd = new Date(prev.prior.date);
+          box.hidden = false;
+          box.innerHTML = "<b>Your last check (" + esc(fmt(pd)) + "):</b> " + prev.prior.total + " out of 24. " +
+            PILLARS.map(function (p, i) { return esc(p.name) + " " + prev.prior.scores[i]; }).join(" · ") + ".";
+        } else { box.hidden = true; }
+      }
+    } catch (err) { /* storage unavailable: results still show */ }
+  }
+  var SESSION = String(Date.now());
+
+  document.getElementById("printBtn").addEventListener("click", function () { window.print(); });
+  document.getElementById("retakeBtn").addEventListener("click", function () {
+    state.answers = {}; state.chosenPillar = null; state.skill = ""; state.skillOther = "";
+    state.safety = {}; state.none = false;
+    document.querySelectorAll('#safetyList input').forEach(function (c) { c.checked = false; });
+    syncSafety();
+    SESSION = String(Date.now());
+    document.querySelectorAll('#pillarScreens input[type=radio]').forEach(function (r) { r.checked = false; });
+    [0, 1, 2, 3].forEach(syncPillar);
+    show("safety");
+  });
+  document.getElementById("exploreBtn").addEventListener("click", function (e) {
+    if (this.getAttribute("href") === "#") e.preventDefault();
+  });
+
+  [0, 1, 2, 3].forEach(syncPillar);
+  show("intro");
+})();
+</script>
+<script src="/assets/mm.js"></script>
+</body>
+</html>

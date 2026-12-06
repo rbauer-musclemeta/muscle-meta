@@ -3,7 +3,7 @@ title: How do I know if I am losing neuroplasticity? 10 self-check questions
 description: Ten plain questions a physical therapist uses to spot whether your brain is slipping or still adapting after 50, plus what to practice next.
 date: 2026-12-05
 updated: ''
-draft: true
+draft: false
 featured: true
 newsletter: true
 pillar: balance-brain-health

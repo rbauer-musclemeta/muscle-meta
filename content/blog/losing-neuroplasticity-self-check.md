@@ -10,8 +10,8 @@ pillar: balance-brain-health
 categories:
   - P4-C12
   - P4-C11
-image: ''
-image_alt: ''
+image: /assets/blog/older-couple-warrior-pose.webp
+image_alt: An older woman and man hold a warrior yoga pose side by side on mats in a gym with resistance bands on the wall.
 related_tool: null
 keywords:
   - how do I know if I am losing neuroplasticity

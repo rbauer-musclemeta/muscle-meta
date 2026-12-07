@@ -135,4 +135,4 @@ begin
     raise exception 'RLS_TESTS_FAILED checks=% failures=%', checks, array_to_string(failures, ' | ');
   end if;
 end $$;
--- Not yet run: apply the migration first, then record the result here.
+-- Last run 2026-12-07 against ikjadymjalaelkpivveh (dev): RLS_TESTS_PASSED checks=14 (rls_program1 29, rls_assessments 20 also passed)

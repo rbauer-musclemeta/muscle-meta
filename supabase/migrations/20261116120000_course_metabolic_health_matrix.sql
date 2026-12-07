@@ -120,6 +120,17 @@ create table if not exists public.lesson_progress (
   updated_at   timestamptz not null default now(),
   primary key (user_id, lesson_id)
 );
+-- The baseline schema already has lesson_progress (id, user_id, lesson_id,
+-- completed_at, seconds_watched; unique (user_id, lesson_id)), so the table
+-- above is skipped there. Add what the course reader writes, and replace the
+-- baseline policies: their insert rule let a member record progress against
+-- any lesson id, including lessons they cannot read.
+alter table public.lesson_progress add column if not exists track text
+  check (track in ('foundation', 'builder', 'performer'));
+alter table public.lesson_progress add column if not exists updated_at timestamptz not null default now();
+drop policy if exists "own progress read" on public.lesson_progress;
+drop policy if exists "own progress update" on public.lesson_progress;
+drop policy if exists "own progress write" on public.lesson_progress;
 alter table public.lesson_progress enable row level security;
 
 -- A member keeps progress only for lessons they can read (the lessons

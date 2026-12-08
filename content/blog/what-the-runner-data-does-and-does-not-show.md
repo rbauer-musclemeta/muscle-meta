@@ -42,7 +42,7 @@ faq:
 
 "Isn't running bad for your knees?" Many of us grew up with that idea.
 
-If you used to run and stopped, or you walk a lot and wonder whether you are wearing something out, it is a fair question. A well-known set of numbers gets quoted in answer. They are worth knowing, and so are their limits.
+If you used to run and stopped, or you walk a lot and wonder whether you are wearing something out, it is a fair question. One large review is often quoted in answer. Its numbers are useful once you also know its limits.
 
 ## What do the numbers say?
 
@@ -73,7 +73,7 @@ All of them were observational. They compared groups of people who already ran, 
 
 ### It cannot show cause
 
-The authors state that they could not tell whether running caused the difference. People who keep running may differ from people who do not in other ways, including past joint injuries. Studies like these cannot fully separate those things.
+Every study in the review was observational, so it could not tell whether running caused the difference. People who keep running may differ from people who do not in other ways, including past joint injuries. Studies like these cannot fully separate those things.
 
 ### The gaps are less certain than the percentages suggest
 
@@ -114,7 +114,7 @@ Rate the ache during your next walk or run, and check it again the next morning.
 <p><strong>Medical disclaimer</strong></p>
 <p>Everything on this site is educational. It does not provide medical advice, diagnosis, or treatment, and it is not a substitute for evaluation by a qualified clinician.</p>
 <p>The assessments and calculators here estimate, they do not measure. Field tests carry meaningful error compared with laboratory testing, and normative bands describe populations rather than individuals. Treat any result as a starting point for a conversation with your own clinician.</p>
-<p>Talk with your physician or physical therapist before beginning a new exercise program — particularly if you have a heart condition, chest pain on exertion, uncontrolled blood pressure, a recent surgery, or have been inactive for some time. Stop any test or session for chest pain, dizziness, or unusual shortness of breath.</p>
+<p>Talk with your physician or physical therapist before beginning a new exercise program, particularly if you have a heart condition, chest pain on exertion, uncontrolled blood pressure, a recent surgery, or have been inactive for some time. Stop any test or session for chest pain, dizziness, or unusual shortness of breath.</p>
 <p>Load as Medicine is an educational course, not treatment. After joint surgery, your surgeon's or physical therapist's protocol comes first. Stop and contact a clinician if a joint is hot, red or swollen with a fever, gives way or gets stuck, cannot take weight after a fall, or if your calf hurts or swells after a joint replacement.</p>
 <p><a href="/legal/medical-disclaimer/">Read the full medical disclaimer</a></p>
 </div>

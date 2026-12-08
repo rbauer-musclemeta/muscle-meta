@@ -1,12 +1,4 @@
 {
-  "_about": "PMIDs already resolved through PubMed. The build checks each reference against this file first and only calls PubMed for PMIDs not listed here. Add an entry ONLY after reading the title in PubMed yourself.",
-  "5694044": {
-    "firstAuthor": "Cooper",
-    "year": "1968",
-    "title": "A means of assessing maximal oxygen intake. Correlation between field and treadmill testing.",
-    "journal": "JAMA",
-    "verified": "2026-09-28"
-  },
   "3600239": {
     "firstAuthor": "Kline",
     "year": "1987",
@@ -14,20 +6,11 @@
     "journal": "Med Sci Sports Exerc",
     "verified": "2026-09-28"
   },
-  "21673494": {
-    "firstAuthor": "Burr",
-    "year": "2011",
-    "title": "The 6-minute walk test as a predictor of objectively measured aerobic fitness in healthy working-aged adults.",
-    "journal": "Phys Sportsmed",
-    "doi": "10.3810/psm.2011.05.1904",
-    "verified": "2026-09-28"
-  },
-  "30646252": {
-    "firstAuthor": "Mandsager",
-    "year": "2018",
-    "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing.",
-    "journal": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2018.3605",
+  "5694044": {
+    "firstAuthor": "Cooper",
+    "year": "1968",
+    "title": "A means of assessing maximal oxygen intake. Correlation between field and treadmill testing.",
+    "journal": "JAMA",
     "verified": "2026-09-28"
   },
   "11153730": {
@@ -44,12 +27,117 @@
     "journal": "Med Sci Sports Exerc",
     "verified": "2026-10-10"
   },
-  "33028588": {
-    "firstAuthor": "Stensvold",
-    "year": "2020",
-    "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
-    "journal": "BMJ",
-    "verified": "2026-10-10"
+  "19487215": {
+    "firstAuthor": "Yusuf",
+    "year": "2010",
+    "title": "Association between weight or body mass index and hand osteoarthritis: a systematic review.",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/ard.2008.106930",
+    "verified": "2026-12-08"
+  },
+  "21673494": {
+    "firstAuthor": "Burr",
+    "year": "2011",
+    "title": "The 6-minute walk test as a predictor of objectively measured aerobic fitness in healthy working-aged adults.",
+    "journal": "Phys Sportsmed",
+    "doi": "10.3810/psm.2011.05.1904",
+    "verified": "2026-09-28"
+  },
+  "22392533": {
+    "firstAuthor": "Loeser",
+    "year": "2012",
+    "title": "Osteoarthritis: a disease of the joint as an organ.",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.34453",
+    "verified": "2026-12-08"
+  },
+  "23867520": {
+    "firstAuthor": "Bauer",
+    "year": "2013",
+    "title": "Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group.",
+    "journal": "J Am Med Dir Assoc",
+    "doi": "10.1016/j.jamda.2013.05.021",
+    "verified": "2026-12-08"
+  },
+  "23899560": {
+    "firstAuthor": "Richter",
+    "year": "2013",
+    "title": "Exercise, GLUT4, and skeletal muscle glucose uptake.",
+    "journal": "Physiol Rev",
+    "doi": "10.1152/physrev.00038.2012",
+    "verified": "2026-12-08"
+  },
+  "25450853": {
+    "firstAuthor": "Øiestad",
+    "year": "2015",
+    "title": "Knee extensor muscle weakness is a risk factor for development of knee osteoarthritis. A systematic review and meta-analysis.",
+    "journal": "Osteoarthritis Cartilage",
+    "doi": "10.1016/j.joca.2014.10.008",
+    "verified": "2026-12-08"
+  },
+  "26535137": {
+    "firstAuthor": "Louati",
+    "year": "2015",
+    "title": "Association between diabetes mellitus and osteoarthritis: systematic literature review and meta-analysis.",
+    "journal": "RMD Open",
+    "doi": "10.1136/rmdopen-2015-000077",
+    "verified": "2026-12-08"
+  },
+  "27539668": {
+    "firstAuthor": "Robinson",
+    "year": "2016",
+    "title": "Low-grade inflammation as a key mediator of the pathogenesis of osteoarthritis.",
+    "journal": "Nat Rev Rheumatol",
+    "doi": "10.1038/nrrheum.2016.136",
+    "verified": "2026-12-08"
+  },
+  "27747394": {
+    "firstAuthor": "Reynolds",
+    "year": "2016",
+    "title": "Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: a randomised crossover study.",
+    "journal": "Diabetologia",
+    "doi": "10.1007/s00125-016-4085-2",
+    "verified": "2026-12-08"
+  },
+  "28536116": {
+    "firstAuthor": "Dai",
+    "year": "2017",
+    "title": "Dietary intake of fibre and risk of knee osteoarthritis in two US prospective cohorts.",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2016-210810",
+    "verified": "2026-12-08"
+  },
+  "28888900": {
+    "firstAuthor": "Graham",
+    "year": "2017",
+    "title": "Sliding enhances fluid and solute transport into buried articular cartilage contacts.",
+    "journal": "Osteoarthritis Cartilage",
+    "doi": "10.1016/j.joca.2017.08.014",
+    "verified": "2026-12-08"
+  },
+  "30087302": {
+    "firstAuthor": "Morales-Ivorra",
+    "year": "2018",
+    "title": "Osteoarthritis and the Mediterranean Diet: A Systematic Review.",
+    "journal": "Nutrients",
+    "doi": "10.3390/nu10081030",
+    "verified": "2026-12-08"
+  },
+  "30539776": {
+    "firstAuthor": "Tu",
+    "year": "2019",
+    "title": "An extensive review regarding the adipokines in the pathogenesis and progression of osteoarthritis.",
+    "journal": "Cytokine",
+    "doi": "10.1016/j.cyto.2018.06.019",
+    "verified": "2026-12-08"
+  },
+  "30646252": {
+    "firstAuthor": "Mandsager",
+    "year": "2018",
+    "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing.",
+    "journal": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2018.3605",
+    "verified": "2026-09-28"
   },
   "31920570": {
     "firstAuthor": "Maier",
@@ -58,6 +146,37 @@
     "journal": "Front Syst Neurosci",
     "doi": "10.3389/fnsys.2019.00074",
     "verified": "2026-12-05"
+  },
+  "32940941": {
+    "firstAuthor": "Merz",
+    "year": "2020",
+    "title": "Role of Skeletal Muscle in Insulin Resistance and Glucose Uptake.",
+    "journal": "Compr Physiol",
+    "doi": "10.1002/cphy.c190029",
+    "verified": "2026-12-08"
+  },
+  "33028588": {
+    "firstAuthor": "Stensvold",
+    "year": "2020",
+    "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
+    "journal": "BMJ",
+    "verified": "2026-10-10"
+  },
+  "34256014": {
+    "firstAuthor": "Wastyk",
+    "year": "2021",
+    "title": "Gut-microbiota-targeted diets modulate human immune status.",
+    "journal": "Cell",
+    "doi": "10.1016/j.cell.2021.06.019",
+    "verified": "2026-12-08"
+  },
+  "35147898": {
+    "firstAuthor": "Buffey",
+    "year": "2022",
+    "title": "The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis.",
+    "journal": "Sports Med",
+    "doi": "10.1007/s40279-022-01649-4",
+    "verified": "2026-12-08"
   },
   "37586942": {
     "firstAuthor": "Hamel",
@@ -74,5 +193,6 @@
     "journal": "Br J Sports Med",
     "doi": "10.1136/bjsports-2024-108589",
     "verified": "2026-12-05"
-  }
+  },
+  "_about": "PMIDs already resolved through PubMed. The build checks each reference against this file first and only calls PubMed for PMIDs not listed here. Add an entry ONLY after reading the title in PubMed yourself."
 }

@@ -62,7 +62,7 @@ export const PROGRAMS: readonly ProgramConfig[] = [
 ];
 
 /* Top-level MatrixApp screens. A program route may never use these names. */
-export const RESERVED_ROUTES: ReadonlySet<string> = new Set(['admin', 'sign-in', 'auth', 'no-access', 'api', '_next']);
+export const RESERVED_ROUTES: ReadonlySet<string> = new Set(['admin', 'sign-in', 'auth', 'no-access', 'api', '_next', 'assess']);
 
 export function programByRoute(route: string): ProgramConfig | null {
   return PROGRAMS.find(p => p.route === route) ?? null;

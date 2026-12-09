@@ -180,3 +180,62 @@ select.app-unit-select{width:auto;max-width:150px}
 .cr-admin-list li.error{color:var(--tier-5)}
 @media (max-width:560px){.cr-big{padding:var(--s-5)}.cr-item-body{padding:0 var(--s-4) var(--s-4)}.cr-item summary{padding:var(--s-3) var(--s-4)}.cr-cards{grid-template-columns:1fr}.cr-lesson-meta{display:none}}
 @media (prefers-reduced-motion:reduce){.cr-card,.cr-item{transition:none}.cr-card:hover{transform:none}}
+/* MM_4P_01 full assessment (tokens only) */
+.app-scale.five{grid-template-columns:repeat(5,1fr)}
+@media(max-width:620px){.app-scale.five{grid-template-columns:1fr}.app-scale.five .app-opt{flex-direction:row;align-items:center;justify-content:flex-start;gap:var(--s-3)}}
+.app-q .hint{font-size:14px;color:var(--ink-muted);margin-top:var(--s-2)}
+.app-score{text-align:center}
+.app-score-n{font-family:var(--font-display);font-size:64px;line-height:1.1;color:var(--ink);margin:var(--s-2) 0 var(--s-3)}
+.app-tier{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:var(--r-pill);border-left:4px solid var(--border);background:var(--border-soft);color:var(--ink)}
+.app-tier.t1{background:var(--tier-1-muted);border-left-color:var(--tier-1)}
+.app-tier.t2{background:var(--tier-2-muted);border-left-color:var(--tier-2)}
+.app-tier.t3{background:var(--tier-3-muted);border-left-color:var(--tier-3)}
+.app-tier.t4{background:var(--tier-4-muted);border-left-color:var(--tier-4)}
+.app-tier.t5{background:var(--tier-5-muted);border-left-color:var(--tier-5)}
+.app-pillar{margin-top:var(--s-6);padding-left:var(--s-4);border-left:4px solid var(--teal)}
+.app-pillar.p2{border-left-color:var(--gold)}
+.app-pillar.p3{border-left-color:var(--purple)}
+.app-pillar.p4{border-left-color:var(--green)}
+.app-pillar h3{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3)}
+.app-pillar-n{font-family:var(--font-display);font-size:26px}
+.app-cats{list-style:none;padding:0;margin:var(--s-3) 0 0}
+.app-cats li{display:grid;grid-template-columns:1fr 1.2fr;gap:var(--s-4);align-items:center;padding:var(--s-3) 0;border-bottom:1px solid var(--border-soft)}
+.app-cats li:last-child{border-bottom:0}
+.app-cats .k{font-size:12px;color:var(--ink-muted)}
+@media(max-width:620px){.app-cats li{grid-template-columns:1fr}}
+.app-bar.p2 i{background:var(--gold)}
+.app-bar.p3 i{background:var(--purple)}
+.app-bar.p4 i{background:var(--green)}
+/* Pillar diamond (components/PillarDiamond.tsx). E/N/R/B colours are the pillar tokens. */
+.mm-diamond{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
+.mm-diamond .ring{fill:none;stroke:var(--border);stroke-width:1;stroke-dasharray:4 7}
+.mm-diamond .ring.outer{stroke:var(--teal-muted);stroke-width:1.6;stroke-dasharray:none}
+.mm-diamond .spoke{stroke:var(--border);stroke-width:1;stroke-dasharray:4 7}
+.mm-diamond .shape{fill:var(--teal-tint);fill-opacity:.85;stroke:var(--teal);stroke-width:2.4;stroke-linejoin:round}
+.mm-diamond .dot-ring{fill:var(--white);stroke-width:3}
+.mm-diamond .bubble{fill:var(--white);stroke-width:1.6}
+.mm-diamond .val{font-family:var(--font-body);font-size:18px;font-weight:700;fill:var(--ink-muted)}
+.mm-diamond .letter{font-family:var(--font-display);font-size:28px;font-weight:700}
+.mm-diamond .short{font-family:var(--font-body);font-size:10px;font-weight:700;letter-spacing:1.4px;fill:var(--ink-muted)}
+.mm-diamond .centre{fill:var(--white);stroke:var(--border);stroke-width:1.6}
+.mm-diamond .centre-ring{fill:none;stroke:var(--teal);stroke-width:1;stroke-dasharray:2 4;opacity:.65}
+.mm-diamond .total{font-family:var(--font-display);font-size:34px;font-weight:700;fill:var(--ink)}
+.mm-diamond .total-label{font-family:var(--font-body);font-size:8.5px;font-weight:700;letter-spacing:1.6px;fill:var(--teal-dark)}
+.mm-diamond .p1 .dot-ring,.mm-diamond .p1 .bubble{stroke:var(--teal)}.mm-diamond .p1 .dot{fill:var(--teal)}.mm-diamond .p1 .letter{fill:var(--teal-dark)}
+.mm-diamond .p2 .dot-ring,.mm-diamond .p2 .bubble{stroke:var(--gold)}.mm-diamond .p2 .dot{fill:var(--gold)}.mm-diamond .p2 .letter{fill:var(--gold-dark)}
+.mm-diamond .p3 .dot-ring,.mm-diamond .p3 .bubble{stroke:var(--purple)}.mm-diamond .p3 .dot{fill:var(--purple)}.mm-diamond .p3 .letter{fill:var(--purple-dark)}
+.mm-diamond .p4 .dot-ring,.mm-diamond .p4 .bubble{stroke:var(--green)}.mm-diamond .p4 .dot{fill:var(--green)}.mm-diamond .p4 .letter{fill:var(--green-dark)}
+.app-matrix{display:grid;grid-template-columns:1fr;gap:var(--s-6);align-items:center}
+@media(min-width:860px){.app-matrix{grid-template-columns:1.1fr 1fr}}
+.app-pcards{display:grid;gap:var(--s-3)}
+.app-pcard{display:grid;grid-template-columns:44px 1fr auto;gap:var(--s-3);align-items:center;padding:var(--s-3) var(--s-4);background:var(--white);border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:var(--r-2)}
+.app-pcard .badge{display:grid;place-items:center;width:44px;height:44px;border-radius:var(--r-2);background:var(--teal-muted);color:var(--teal-dark);font-family:var(--font-display);font-size:22px;font-weight:700}
+.app-pcard .name{font-family:var(--font-display);font-size:19px;color:var(--ink)}
+.app-pcard .n{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--teal-dark)}
+.app-pcard.p2{border-left-color:var(--gold)}.app-pcard.p2 .badge{background:var(--gold-muted);color:var(--gold-dark)}.app-pcard.p2 .n{color:var(--gold-dark)}
+.app-pcard.p3{border-left-color:var(--purple)}.app-pcard.p3 .badge{background:var(--purple-muted);color:var(--purple-dark)}.app-pcard.p3 .n{color:var(--purple-dark)}
+.app-pcard.p4{border-left-color:var(--green)}.app-pcard.p4 .badge{background:var(--green-muted);color:var(--green-dark)}.app-pcard.p4 .n{color:var(--green-dark)}
+.app-tierscale{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:var(--s-3)}
+.app-tierscale span{height:6px;border-radius:var(--r-pill);opacity:.35}
+.app-tierscale span.on{opacity:1}
+.app-tierscale .t5{background:var(--tier-5)}.app-tierscale .t4{background:var(--tier-4)}.app-tierscale .t3{background:var(--tier-3)}.app-tierscale .t2{background:var(--tier-2)}.app-tierscale .t1{background:var(--tier-1)}

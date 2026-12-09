@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { requireMember, hasAccess, getJourney, programDay } from '@/lib/program';
 import { PROGRAMS, programHome, stepPath } from '@/programs/registry';
 import { PUBLIC_SITE_URL } from '@/lib/env';
+import { FULL, getFullAssessment } from '@/lib/assess';
 
 /* MatrixApp home: every program the member has, with where they are in it,
    followed by the programs they could add. Programs come from the registry;
@@ -10,6 +11,12 @@ export default async function MyPrograms() {
   const member = await requireMember();
   const mine = PROGRAMS.filter(p => hasAccess(member, p.access));
   const others = PROGRAMS.filter(p => !hasAccess(member, p.access));
+
+  // The full assessment is free for every member: not a program, no entitlement.
+  const full = await getFullAssessment(member.id);
+  const fullStatus = !full ? null : full.openSessionId ? 'In progress' : full.result ? 'Completed' : 'Free';
+  const fullCta = !full ? null : full.openSessionId ? 'Continue' : full.result ? 'See my results' : 'Start';
+  const fullHref = full?.result && !full.openSessionId ? `${FULL.base}/results` : FULL.base;
 
   const cards = await Promise.all(mine.map(async p => {
     const j = await getJourney(member.id, p);
@@ -26,6 +33,16 @@ export default async function MyPrograms() {
     <div className="app-wrap">
       <span className="eyebrow">MatrixApp</span>
       <h1 className="app-h1">My programs</h1>
+      {full && (
+        <div className="app-card">
+          <span className={`app-pill${fullStatus === 'Free' ? ' gold' : ''}`}>{fullStatus}</span>
+          <h2 style={{ marginTop: 'var(--s-3)' }}>{FULL.title}</h2>
+          <p>{FULL.summary}</p>
+          <div className="app-actions" style={{ marginTop: 'var(--s-5)' }}>
+            <Link className="mmm-btn mmm-btn-primary" href={fullHref}>{fullCta}</Link>
+          </div>
+        </div>
+      )}
       {cards.length === 0 && (
         <p className="lede">You are signed in as {member.email}. You do not have a program yet; the ones below are available.</p>
       )}

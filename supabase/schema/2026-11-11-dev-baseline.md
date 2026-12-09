@@ -36,7 +36,14 @@ Same read-only fingerprint query on both projects:
   Production shows the same, plus Postgres 15.8 patches outstanding and
   leaked-password protection off (dev runs Postgres 17).
 
-## Production needs a one-time history repair before these files deploy
+## Production history repair (done 2026-11-28, approved by Randy)
+
+Applied through the Supabase connector as one `update` of
+`supabase_migrations.schema_migrations` (same result as the two commands below;
+the CLI is not available in the cloud session). Production's history now lists
+exactly the first 18 repo files; nothing else in production changed.
+
+### Original instructions
 
 Production recorded the eight post-folder migrations under different version
 numbers from the repo files. Until that is repaired, `supabase db push` would
@@ -55,3 +62,23 @@ supabase migration repair --status reverted 20260928151111 20260928151244 \
 
 The ten recovered files already carry production's own version numbers, so
 they need no repair.
+
+## 2026-11-29: the 4P migrations reach production (Randy approved)
+
+Applied to production, in order, from the repo files:
+`20261111180000_assessment_foundation_generic`, `20261111180500_assessment_results_shared`,
+`20261111181000_mm_4p_01_publish`. Their history versions were then set to the
+repo file names, so production's history now lists all 21 repo files.
+
+- Before: 20 stored answers (all `raw_value`) and 2 Four-Lens results; all
+  satisfy the new checks. P3/P4 category weights changed from the equal
+  placeholders to 0.38/0.30/0.32 and 0.54/0.46.
+- The MM_4P_01 definition in production has the same md5 as dev
+  (`7fad170d…`, 65 questions), published, access `free`.
+- `complete-assessment` deployed as version 2; all six files byte-identical
+  to the repo. The FLR scoring code is unchanged; the deploy also brings the
+  baseline metric wording (units, resting heart rate) already on `main`.
+- `rls_program1.sql`: RLS_TESTS_PASSED checks=29. `rls_assessments.sql`:
+  RLS_ASSESSMENTS_PASSED checks=20. Security advisors: no new findings
+  (still `admin_members` by design, leaked-password protection off, Postgres
+  15.8 patches outstanding).

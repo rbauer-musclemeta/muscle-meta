@@ -33,6 +33,14 @@ references:
     citation: "Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing. 2019;48(1):16-31. doi:10.1093/ageing/afy169"
     claim: The European consensus treats low muscle strength as the key feature of sarcopenia, uses physical performance to grade severity, and does not allow a self-guided program to diagnose it.
     grade: Established
+  - pmid: "43142419"
+    citation: "Mohamed AA, Mohamed AA, Negida M, Al-Qunbar A, Daher M, Abboud JA. Effects of GLP-1 receptor agonists on bone mineral density and bone turnover in adults without diabetes: a systematic review and meta-analysis. Osteoporos Int. 2026. doi:10.1007/s00198-026-08350-6"
+    claim: In six randomized trials of adults with overweight or obesity and without diabetes, GLP-1 receptor agonists were linked to a small drop in total hip bone density, with no significant change at the spine, femoral neck, or in bone turnover markers. Most trials had a high risk of bias.
+    grade: Promising
+  - pmid: "43119536"
+    citation: "Belfield AE, Korzepa M, Waddell A, Rogers LM, Quinlan JI, Breen L. A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression. Am J Clin Nutr. 2026;124(6):101542. doi:10.1016/j.ajcnut.2026.101542"
+    claim: In 33 randomized trials of diet-based weight loss, higher protein kept 0.26 kg more fat-free mass than normal protein, with wide variation between trials and a smaller effect than earlier reviews. In an exploratory analysis, exercise added to this benefit in adults under 60 but not clearly in adults 60 and older. The trials did not involve GLP-1 medications.
+    grade: Promising
 faq:
   - q: Does losing lean mass mean I am losing skeletal muscle?
     a: Not necessarily. Lean mass is a broader category that includes skeletal muscle, organs, and water, and home scales estimate it roughly. Strength and function measures tell you more about how well your muscles perform.
@@ -52,13 +60,16 @@ In short, adults over 45 can support strength during GLP-1-assisted weight loss 
 
 Body weight is a mix of fat, water, bone, and lean tissue. Lean tissue includes skeletal muscle, but the two are not measured the same way, and neither one tells you how well your muscles work. A 2026 meta-analysis of 20 randomized trials and 15,782 adults found that lean mass made up 25% to 39% of the weight lost on incretin medications, with moderate variation between trials [1]. Lifestyle programs alone showed a similar share. The lowest share, about 17.5%, appeared when lifestyle change included resistance training [1].
 
+Bone can change too. A December 2026 review of six randomized trials in adults without diabetes found a small drop in hip bone density with GLP-1 medications, with no clear change at the other sites measured [7]. The authors say this may reflect the weight loss itself, including less load on the skeleton and some lean mass loss, though a direct drug effect on bone can't be ruled out. Most of the trials had a high risk of bias, so treat this as an early signal and a good question for your clinician, not a settled finding.
+
 ## What the strength evidence supports
 
-The most direct evidence comes from trials of resistance training during diet-based weight loss. Three sources point the same way, and each has its own limits.
+The most direct evidence comes from trials of resistance training during diet-based weight loss. Four sources are worth knowing, and each has its own limits.
 
 - **Diet-based trials (25 studies):** Adding resistance exercise to a diet protected fat-free mass with moderate certainty and was linked to greater strength gains with low certainty [2]. Most participants were 18 to 65, and the trials were not designed around GLP-1 medications.
 - **A 12-week GLP-1 study (245 adults):** Those in a program with strength-focused coaching lost an adjusted 6.0% of baseline weight, compared with 3.3% in controls, and their muscle-mass percentage rose more [3]. It was not randomized, it used home scales, and some authors worked for the company that ran the program. Treat it as an encouraging signal, not proof of muscle preservation, since a rising muscle percentage can partly reflect fat falling.
 - **A one-year liraglutide trial:** Exercise combined with liraglutide improved weight-loss maintenance more than either treatment alone [4]. It tested the combination directly, but not a self-guided course like this one.
+- **A 2026 protein review (33 diet trials):** In an early look within the data, exercise added to the lean mass that higher protein kept in adults under 60. In adults 60 and older the added benefit was smaller and not clear, with a wide range of possible results [8]. That is uncertainty, not proof that training stops helping, and none of these trials used GLP-1 medications.
 
 ## The five movement patterns
 
@@ -78,11 +89,11 @@ Plan two strength practices each week. On a hard week, one shorter session of fi
 
 Some weeks will not fit the plan. Appetite may drop, nausea may flare, and sleep may suffer. In those weeks, keep one session rather than dropping the week. Repeat a stable variation, slow the lowering phase to work on control, or use the minimum version. A consolidation week protects the habit and shows you how much recovery you have.
 
-Lower appetite changes the plan, but it does not remove the need to check whether you are eating and drinking enough. Write down the barriers you notice and bring them to your clinician or a registered dietitian. Consensus guidance from European obesity and nutrition groups recommends monitoring diet quality, protein, function, and body composition where indicated, with decisions made together with the patient [5]. This course does not set a universal protein target, because kidney function, medical history, and medication plans all change what is appropriate.
+Lower appetite changes the plan, but it does not remove the need to check whether you are eating and drinking enough. Write down the barriers you notice and bring them to your clinician or a registered dietitian. Consensus guidance from European obesity and nutrition groups recommends monitoring diet quality, protein, function, and body composition where indicated, with decisions made together with the patient [5]. A 2026 review of 33 diet trials found that eating more protein during weight loss kept about half a pound more lean mass than a normal intake, a smaller benefit than earlier reviews reported [8]. These were not GLP-1 trials, so treat it as a reason to ask about protein, not a number to chase. This course does not set a universal protein target, because kidney function, medical history, and medication plans all change what is appropriate.
 
 ## Train safely
 
-Talk with your prescribing clinician before you start if you have had recent surgery or a fracture, have fallen recently, have significant balance problems, or have heart, neurologic, or kidney concerns. Decisions about starting, changing, or stopping your medication stay with your prescriber.
+Talk with your prescribing clinician before you start if you have had recent surgery or a fracture, have been told you have low bone density or osteoporosis, have fallen recently, have significant balance problems, or have heart, neurologic, or kidney concerns. Decisions about starting, changing, or stopping your medication stay with your prescriber.
 
 How to do this safely:
 

@@ -122,5 +122,21 @@
     "journal": "Age Ageing",
     "doi": "10.1093/ageing/afy169",
     "verified": "2026-12-06"
+  },
+  "43142419": {
+    "firstAuthor": "Mohamed",
+    "year": "2026",
+    "title": "Effects of GLP-1 receptor agonists on bone mineral density and bone turnover in adults without diabetes: a systematic review and meta-analysis.",
+    "journal": "Osteoporos Int",
+    "doi": "10.1007/s00198-026-08350-6",
+    "verified": "2026-12-12"
+  },
+  "43119536": {
+    "firstAuthor": "Belfield",
+    "year": "2026",
+    "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.",
+    "journal": "Am J Clin Nutr",
+    "doi": "10.1016/j.ajcnut.2026.101542",
+    "verified": "2026-12-12"
   }
 }

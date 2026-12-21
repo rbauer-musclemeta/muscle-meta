@@ -146,5 +146,26 @@
     "journal": "Am J Cardiol",
     "doi": "10.1016/0002-9149(89)90496-7",
     "verified": "2026-12-21"
+  },
+  "12091180": {
+    "firstAuthor": "ATS",
+    "year": "2002",
+    "title": "ATS statement: guidelines for the six-minute walk test.",
+    "journal": "Am J Respir Crit Care Med",
+    "verified": "2026-12-21"
+  },
+  "21681120": {
+    "firstAuthor": "Ainsworth",
+    "year": "2011",
+    "title": "2011 Compendium of Physical Activities: a second update of codes and MET values.",
+    "journal": "Med Sci Sports Exerc",
+    "verified": "2026-12-21"
+  },
+  "9088842": {
+    "firstAuthor": "Berthon",
+    "year": "1997",
+    "title": "A 5-min running field test as a measurement of maximal aerobic velocity.",
+    "journal": "Eur J Appl Physiol Occup Physiol",
+    "verified": "2026-12-21"
   }
 }

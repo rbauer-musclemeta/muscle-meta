@@ -1,6 +1,6 @@
 ---
-title: 'Functional reserve: the gap between what you can do and what your day asks of you'
-description: Functional reserve is the margin between your peak capacity and the effort daily life demands. Here is why it shrinks, why it matters and how to track it.
+title: 'What is functional reserve? Why everyday tasks feel harder after 50'
+description: Functional reserve is the gap between your peak capacity and what daily life demands. A PT explains why it shrinks after 50, why it matters and how to measure it.
 date: 2026-12-21
 updated: ''
 draft: true
@@ -11,13 +11,19 @@ categories:
   - P1-C5
   - P1-C2
   - P3-C8
+related_tool:
+  url: /downloads/functional-reserve-starter-kit/
+  label: Download the free functional reserve starter kit
 keywords:
   - functional reserve
-  - METs
-  - percent of peak capacity
+  - what is functional reserve
+  - aerobic fitness decline with age
+  - VO2 max after 50
+  - METs explained
   - Duke Activity Status Index
-  - recovery after surgery
-  - aerobic capacity after 50
+  - six-minute walk test
+  - recovery after surgery or hospital stay
+  - independence in older adults
 references:
   - claim: In 122,007 adults followed for a median of 8.4 years, lower treadmill fitness was linked to higher all-cause mortality, with below-average versus above-average fitness carrying a risk similar to smoking or diabetes.
     grade: Established
@@ -34,7 +40,7 @@ references:
     pmid: '16043637'
     citation: 'Fleg JL, Morrell CH, Bos AG, et al. Accelerated longitudinal decline of aerobic capacity in healthy older adults. Circulation. 2005;112(5):674-682.'
     url: ''
-  - claim: A review proposed that loss of independence becomes likely when maximal oxygen intake falls below about 18 mL/kg/min in men and 15 mL/kg/min in women, a level typically reached at 80 to 85 years. This is a threshold estimate from a narrative review, not a measured cutoff.
+  - claim: A review proposed that loss of independence becomes likely when maximal oxygen intake falls below about 18 mL/kg/min in men and 15 mL/kg/min in women, a level typically reached at 80 to 85 years, and that regular aerobic exercise can slow or reverse the decline by an estimated 10 or more years of biological age. These are estimates from a narrative review, not measured cutoffs.
     grade: Promising
     pmid: '18403414'
     citation: 'Shephard RJ. Maximal oxygen intake and independence in old age. Br J Sports Med. 2009;43(5):342-346.'
@@ -64,30 +70,41 @@ references:
     pmid: '20504351'
     citation: 'Ross RM, Murthy JN, Wollak ID, Jackson AS. The six minute walk test accurately estimates mean peak oxygen uptake. BMC Pulm Med. 2010;10:31.'
     url: ''
+  - claim: 'The Duke Activity Status Index, a 12-item self-administered questionnaire, correlated with measured peak oxygen uptake (Spearman 0.80 in the development group and 0.58 in an independent group of 50 people).'
+    grade: Established
+    pmid: '2782256'
+    citation: 'Hlatky MA, Boineau RE, Higginbotham MB, et al. A brief self-administered questionnaire to determine functional capacity (the Duke Activity Status Index). Am J Cardiol. 1989;64(10):651-654.'
+    url: ''
 faq:
-  - q: What is functional reserve?
-    a: It is the margin between the most effort your body can produce and the effort your daily tasks demand. A wide margin means everyday life feels easy and you have room to recover. A narrow margin means ordinary tasks run close to your limit.
-  - q: What is a MET?
-    a: One MET is the energy you use sitting quietly. A task rated at 4 METs takes about four times your resting effort. Your peak METs is the hardest effort you can sustain briefly, and it is the ceiling your reserve is measured against.
-  - q: Can I rebuild functional reserve after 60, or after surgery?
-    a: In most people, yes. Aerobic capacity responds to regular training at any age, and the earlier you start after a setback the less ground you have to recover. Your clinician can tell you when it is safe to begin.
+  - q: What is a good functional reserve after 60?
+    a: There is no single cutoff, but two numbers help. In a meta-analysis of 33 studies, people with a peak below 7.9 METs had clearly higher mortality than those above it (Kodama, 2009). And one review put the risk of losing independence at below about 18 mL/kg/min for men and 15 for women, roughly 5 and 4.3 METs (Shephard, 2009). I encourage patients to keep their peak well above 5 METs and to keep most daily tasks under half of it.
+  - q: Can you rebuild functional reserve after a hospital stay or surgery?
+    a: In most people, yes. Reserve drops fast with inactivity, about 12% of aerobic capacity after ten days of bed rest in one small study of healthy older adults (Kortebein, 2008), but aerobic capacity responds to training at any age. Start once your clinician clears you, keep most daily tasks under 50% of your peak while you rebuild, and retest every four to six weeks so you can see the ceiling rise.
+  - q: What is the 50% rule for daily activity?
+    a: It is a clinical rule I use with people rebuilding after illness or surgery. Keep most daily tasks at or below about half of your peak METs. A task above the line is not forbidden. It is a signal to split the job into shorter pieces with rests, or to save it for a stronger week. It is a clinical guideline from my Recovery Reserve framework, not a research threshold, and it relaxes once your goal shifts to performance.
+  - q: Is the six-minute walk test accurate enough to set my peak?
+    a: It is accurate enough to track, not to diagnose. Across 1,083 patients with heart and lung conditions, six-minute walk distance predicted average peak oxygen uptake well, but an individual estimate could be off by about 3.8 mL/kg/min, roughly one MET (Ross, 2010). That is why I ask people to repeat the same test on the same route every six to eight weeks and watch the trend. For a precise number, a cardiopulmonary exercise test in a lab gives one.
 ---
 
-Most people I see do not come in saying their VO2max has dropped. They say the stairs at their daughter's house feel steeper than they used to. They say a day of yard work now costs them the next two days. They say they are fine, mostly, but everything takes more out of them.
+Functional reserve is the gap between the hardest effort your body can produce and the effort your everyday life asks of it. When the gap is wide, stairs, groceries and yard work feel easy and you bounce back quickly. When it narrows, the same tasks run close to your limit, and you feel it as fatigue, slow recovery and days that cost more than they should.
 
-What they are describing has a name. I call it functional reserve, and once you see it, a lot of confusing symptoms start to make sense.
+In my practice as a physical therapist, this is one of the most common problems I see and one of the least named. People rarely tell me their aerobic capacity has dropped. They tell me the stairs at their daughter's house feel steeper than they used to, or that a Saturday in the garden now costs them Sunday and Monday too.
 
-## What functional reserve means
+## How do METs measure your ceiling?
 
-Think of your body as having a ceiling: the hardest effort you can produce for a short time. We measure that ceiling in METs. One MET is the energy you use sitting still. A task rated at 4 METs takes about four times that.
+A MET (metabolic equivalent) is a unit of effort. One MET is the energy you use sitting quietly. A task rated at 4 METs takes about four times that.
 
-Your daily life sits underneath that ceiling. Carrying groceries, climbing stairs, walking the dog briskly, getting up off the floor. Each task has a cost, and that cost does not change much as you age. What changes is the ceiling.
+Your **peak METs** is your ceiling: the hardest effort you can sustain for a short time. It is the same thing as your VO2max, written in a friendlier unit. Divide VO2max in mL/kg/min by 3.5 and you have peak METs, so 18 mL/kg/min is about 5 METs.
 
-Functional reserve is the gap between the two.
+Every daily task has a MET cost, and that cost barely changes as you age. A flight of stairs costs a 70-year-old about what it costs a 40-year-old. What changes is the ceiling above it.
 
-Here is why that matters. Picture two 68-year-old women, Maria and Joan. Maria walks daily and lifts twice a week, and her peak is about 9 METs. Joan is home after a hospital stay, and her peak is about 5. A flight of stairs costs both of them roughly 4 METs. For Maria that is under half her capacity. It feels like moderate work, and she recovers quickly. For Joan the same stairs use 80% of everything she has. Same stairs, same groceries. Completely different day. (Maria and Joan are illustrative profiles, not real patients.)
+## Why does the same task feel harder after 60?
 
-> The task did not get harder. Your margin got smaller.
+Picture two 68-year-old women. Maria walks daily and lifts twice a week, and her peak is about 9 METs. Joan is home after a hospital stay, and her peak is about 5. Both climb the same flight of stairs at roughly 4 METs.
+
+For Maria, the stairs use 44% of her ceiling. It feels like moderate work, and she recovers quickly. For Joan, the same stairs use 80% of everything she has. Same stairs, completely different day. (Maria and Joan are illustrative profiles, not real patients.)
+
+> The stairs did not get steeper. The margin got smaller.
 
 <section class="frv frv-s1" id="frv-s1" aria-labelledby="frv-s1-title">
   <p class="frv-eyebrow">Functional reserve, visual 1</p>
@@ -176,17 +193,23 @@ Here is why that matters. Picture two 68-year-old women, Maria and Joan. Maria w
 })();
 </script>
 
-## Where readers usually feel it first
+## Where do people feel a shrinking reserve first?
 
-**"I'm more tired than I should be."** Fatigue that seems out of proportion is often a reserve problem. When ordinary tasks run at 70 or 80% of your ceiling, you are doing hard work all day without calling it exercise.
+### "I'm more tired than I should be"
 
-**"I'm recovering from surgery, illness or a hospital stay."** Inactivity takes reserve fast. In one small study, ten days of bed rest in healthy adults around 67 years old lowered aerobic capacity by 12% and leg strength by 13% [6]. Many people go home with a lower ceiling than they had before, and then try to resume their old routine at the old pace. That is when setbacks happen.
+Fatigue that seems out of proportion to what you did is often a reserve problem. When ordinary tasks run at 70 or 80% of your ceiling, you are doing hard work all day without calling it exercise.
 
-**"I have surgery coming up."** Your surgical team cares about this more than you might expect. In a large international study, clinicians' judgement of patients' fitness picked up only about one in five people who could not reach 4 METs on a formal exercise test [7]. A simple 12-question survey, the Duke Activity Status Index, did better at predicting complications, and a score of 34 has emerged as a useful dividing line [8].
+### "I'm recovering from surgery, illness or a hospital stay"
 
-**"I'm active and I want to stay that way."** Aerobic capacity declines with age even in healthy people, and the decline speeds up. In one long-running study it fell 3 to 6% per decade in the 20s and 30s but more than 20% per decade from the 70s onward, whatever people reported for their leisure activity [3]. Staying active is not the same as protecting your ceiling. If you want to keep the margin, you have to train it on purpose.
+Inactivity takes reserve quickly. In one small study, ten days of bed rest in 11 healthy adults around 67 years old lowered aerobic capacity by 12% and knee strength by 13% [6]. Many people go home with a lower ceiling than they had before and try to resume their old routine at the old pace. That is often when setbacks happen.
 
-**"I have good days and crash days."** The push-and-pay pattern is a classic sign of a narrow reserve. On a good day you spend more than your margin allows, and the next day you pay for it.
+### "I have surgery coming up"
+
+Your surgical team cares about your reserve more than you might expect. In an international study of 1,401 adults having major surgery, clinicians' judgement of fitness picked up only about one in five patients who could not reach 4 METs on a formal exercise test [7]. A 12-question survey, the Duke Activity Status Index (DASI), predicted complications better, and a score of 34 has emerged as a useful dividing line [8].
+
+### "I have good days and crash days"
+
+The push-and-pay pattern is a classic sign of a narrow reserve. On a good day you spend more than your margin allows, and the next day you pay for it.
 
 <section class="frv frv-s2" id="frv-s2" aria-labelledby="frv-s2-title">
   <p class="frv-eyebrow">Functional reserve, visual 2</p>
@@ -263,13 +286,11 @@ Here is why that matters. Picture two 68-year-old women, Maria and Joan. Maria w
 })();
 </script>
 
-## Why it matters beyond feeling tired
+## How fast does functional reserve decline with age?
 
-Reserve is not just about comfort. It is one of the strongest health signals we have.
+Aerobic capacity falls with age even in healthy, active people, and the fall speeds up. In the Baltimore Longitudinal Study of Aging, 810 healthy adults were retested over a median of 7.9 years. Peak VO2 dropped 3 to 6% per decade in the 20s and 30s and more than 20% per decade from the 70s onward, whatever people reported for their leisure activity [3].
 
-Across 33 studies and more than 100,000 people, each 1-MET higher peak capacity was associated with a 13% lower risk of death from any cause [2]. In a Cleveland Clinic cohort of over 120,000 adults, below-average fitness carried a mortality risk similar in size to smoking or diabetes [1]. These are associations, not proof that fitness alone explains the difference, but the pattern is remarkably consistent.
-
-Reserve also tracks independence. In older adults followed for eight years, each 1 mL/kg/min lower aerobic capacity raised the odds of becoming dependent by 14%, even after accounting for age and chronic disease [5]. One review estimated that independence becomes hard to hold once aerobic capacity drops below about 18 mL/kg/min for men and 15 for women [4]. Eighteen works out to roughly 5 METs, which is why I treat 5 METs as a line worth staying well above.
+Staying active does not stop that slope. What it changes is where you start on it, and a higher starting point buys years before your ceiling nears your daily demands.
 
 <section class="frv frv-s3" id="frv-s3" aria-labelledby="frv-s3-title">
   <p class="frv-eyebrow">Functional reserve, visual 3</p>
@@ -375,32 +396,37 @@ Reserve also tracks independence. In older adults followed for eight years, each
 })();
 </script>
 
-The encouraging part is that this ceiling is trainable. You cannot change how many METs your stairs cost, but you can raise the ceiling over them.
+## Why does functional reserve matter for longevity and independence?
 
-## How to measure your own reserve
+Your ceiling is one of the strongest health signals we can measure. Across 33 studies and more than 100,000 people, each 1-MET higher peak capacity was associated with a 13% lower risk of death from any cause [2]. In a Cleveland Clinic cohort of over 120,000 adults, below-average fitness carried a mortality risk similar in size to smoking or diabetes [1]. These are associations, not proof that fitness alone explains the difference, but the pattern holds across many studies.
 
-You do not need a lab. Two simple tools give you a usable starting point.
+Reserve also tracks independence. In 297 adults aged 55 to 86 followed for eight years, each 1 mL/kg/min lower aerobic capacity raised the odds of becoming dependent by 14%, after accounting for age and chronic disease [5]. One review estimated that independence becomes hard to hold once aerobic capacity drops below about 18 mL/kg/min for men and 15 for women [4]. Eighteen works out to roughly 5 METs, which is why I treat 5 METs as a line worth staying well above.
 
-- **A six-minute field test.** Walk, run-walk or run as far as you safely can in six minutes, on a flat measured route. Distance converts to an estimate of your peak METs. For a group, the walking version estimates average capacity well; for one person it can be off by about one MET either way [9]. That is why I care more about your trend than your first number.
-- **The Duke Activity Status Index.** Twelve yes-or-no questions about what you can do. It is a good choice before surgery, early in recovery, or any time a timed test is not appropriate.
+## How do you measure your functional reserve at home?
 
-## How to test safely
+You do not need a lab. Two simple tools give you a usable starting number.
+
+The **six-minute field test** asks you to walk, run-walk or run as far as you safely can in six minutes on a flat, measured route. The distance converts to an estimate of peak METs. Across groups, the walking version estimates average capacity well, but for one person it can be off by about one MET either way [9]. Repeat the same test every six to eight weeks and watch the trend rather than the single number. If you want to compare other field tests, I cover them in [three field tests that estimate your VO2max](/blog/three-field-tests-for-vo2max/), and the [Oxygen Engine](/tools/oxygen-engine/) runs the equations for you.
+
+The **Duke Activity Status Index** is twelve yes-or-no questions about everyday activities. In its original validation, scores tracked peak oxygen uptake measured on a treadmill [10]. It suits anyone preparing for surgery, early in recovery, or not cleared for a timed test.
+
+### How to test safely
 
 - Warm up with five minutes of easy walking.
 - Stop straight away if you feel chest pain or pressure, unusual breathlessness, dizziness or palpitations.
-- If you have a heart or lung condition, have had recent surgery, or have been told to limit exertion, check with your clinician before any timed test. Use the questionnaire instead until you are cleared.
-- Running options are for people who already run comfortably and pass a readiness screen. If in doubt, walk.
+- If you have a heart or lung condition, have had recent surgery, or have been told to limit exertion, check with your clinician before any timed test, and use the questionnaire until you are cleared.
+- Only use the running versions if you already run comfortably. If in doubt, walk.
 
-## Put it to work with the Functional Reserve Tracker
+## How do you rebuild functional reserve?
 
-I built the Functional Reserve Tracker so you can see your margin instead of guessing at it.
+Aerobic capacity responds to training at any age. A review of fitness and independence in older adults concluded that regular aerobic exercise can slow or reverse the decline, by an estimated ten or more years of biological age [4].
 
-You start by setting your ceiling, with the six-minute test (walk, run-walk or run) or the Duke Activity Status Index. From there, you check the tasks in your day. The tracker shows how close each one sits to your peak, and how much of your usable range above rest it takes.
+While you are rebuilding after illness or surgery, I use a simple clinical rule: keep most daily tasks at or below about 50% of your peak. Tasks above that line are not off limits. They are a cue to break the job into pieces, rest between them, or save it for a stronger week. As your peak rises, more of your day falls under the line without you doing anything differently. This 50% line is a clinical guideline from my Recovery Reserve framework, not a research threshold.
 
-If you are recovering, it applies the rule I use in clinic: keep most daily tasks at or below about 50% of your peak while you rebuild. Tasks above that line are not forbidden, but they are a cue to break the job into pieces, rest between them, or save it for a stronger week. A weekly recovery check helps you spot the push-and-pay cycle before it costs you a week.
+If your goal is performance rather than recovery, the rule relaxes. You train in effort zones above it on purpose, then retest to see whether the ceiling moved.
 
-If your goal is performance, switch to the Performance setting. It turns the 50% rule off, gives you intensity zones and target paces, and prompts a retest every six to eight weeks so you can watch the ceiling move.
+The Functional Reserve Tracker puts all of this in one place. You set your peak with the six-minute test or the DASI, check how much of it your daily tasks use, follow the 50% rule while you recover, or switch to Performance mode with training zones and retest reminders.
 
-Your data stays in your own browser, and you can download a report to bring to your physical therapist or physician.
+## Get the functional reserve starter kit
 
-Set your peak this week. Then check one task that has started to feel harder than it should. The number will tell you whether the task changed, or your margin did.
+The free starter kit gives you everything you need to find your number this week: a six-minute test record sheet, the DASI checklist with scoring, a task card that shows where your 50% line sits, and the safety stop list to keep beside you while you test. Download it, set your peak, then check one task that has started to feel harder than it should. The number will tell you whether the task changed or your margin did.

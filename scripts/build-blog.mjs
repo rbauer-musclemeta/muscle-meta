@@ -243,7 +243,7 @@ const pillarChip = key => {
 };
 
 function readingMinutes(md) {
-  const words = md.replace(/[#>*_`\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
+  const words = md.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/[#>*_`\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 230));
 }
 

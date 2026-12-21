@@ -85,7 +85,7 @@ Your daily life sits underneath that ceiling. Carrying groceries, climbing stair
 
 Functional reserve is the gap between the two.
 
-Here is why that matters. Say a task costs 4 METs. If your peak is 8 METs, that task uses half your capacity. It feels like moderate work, and you recover quickly. If your peak has slipped to 5 METs, the same task uses 80% of everything you have. Same stairs, same groceries. Completely different day.
+Here is why that matters. Picture two 68-year-old women, Maria and Joan. Maria walks daily and lifts twice a week, and her peak is about 9 METs. Joan is home after a hospital stay, and her peak is about 5. A flight of stairs costs both of them roughly 4 METs. For Maria that is under half her capacity. It feels like moderate work, and she recovers quickly. For Joan the same stairs use 80% of everything she has. Same stairs, same groceries. Completely different day. (Maria and Joan are illustrative profiles, not real patients.)
 
 > The task did not get harder. Your margin got smaller.
 

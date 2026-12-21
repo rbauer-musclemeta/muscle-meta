@@ -425,8 +425,8 @@ While you are rebuilding after illness or surgery, I use a simple clinical rule:
 
 If your goal is performance rather than recovery, the rule relaxes. You train in effort zones above it on purpose, then retest to see whether the ceiling moved.
 
-The Functional Reserve Tracker puts all of this in one place. You set your peak with the six-minute test or the DASI, check how much of it your daily tasks use, follow the 50% rule while you recover, or switch to Performance mode with training zones and retest reminders.
+If you want to follow your numbers over time, the Functional Reserve Tracker, available to purchase as a download, puts all of this in one place. You set your peak with the six-minute test or the DASI, check how much of it your daily tasks use, follow the 50% rule while you recover, or switch to Performance mode with training zones and retest reminders.
 
 ## Get the functional reserve starter kit
 
-The free starter kit gives you everything you need to find your number this week: a six-minute test record sheet, the DASI checklist with scoring, a task card that shows where your 50% line sits, and the safety stop list to keep beside you while you test. Download it, set your peak, then check one task that has started to feel harder than it should. The number will tell you whether the task changed or your margin did.
+The free starter kit gives you everything you need to find your number this week: a six-minute test record sheet, the DASI checklist with scoring, a task card that shows where your 50% line sits, and the safety stop list to keep beside you while you test. Download it, set your peak, then check one task that has started to feel harder than it should. The number will tell you whether the task changed or your margin did. When you are ready to log tasks and retests week by week, the kit also shows you how to get the full tracker.

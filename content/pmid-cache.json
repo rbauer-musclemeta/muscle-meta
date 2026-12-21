@@ -74,5 +74,69 @@
     "journal": "Br J Sports Med",
     "doi": "10.1136/bjsports-2024-108589",
     "verified": "2026-12-05"
+  },
+  "19454641": {
+    "firstAuthor": "Kodama",
+    "year": "2009",
+    "title": "Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events in healthy men and women: a meta-analysis.",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2009.681",
+    "verified": "2026-12-21"
+  },
+  "16043637": {
+    "firstAuthor": "Fleg",
+    "year": "2005",
+    "title": "Accelerated longitudinal decline of aerobic capacity in healthy older adults.",
+    "journal": "Circulation",
+    "doi": "10.1161/CIRCULATIONAHA.105.545459",
+    "verified": "2026-12-21"
+  },
+  "18403414": {
+    "firstAuthor": "Shephard",
+    "year": "2009",
+    "title": "Maximal oxygen intake and independence in old age.",
+    "journal": "Br J Sports Med",
+    "doi": "10.1136/bjsm.2007.044800",
+    "verified": "2026-12-21"
+  },
+  "15450038": {
+    "firstAuthor": "Paterson",
+    "year": "2004",
+    "title": "Longitudinal study of determinants of dependence in an elderly population.",
+    "journal": "J Am Geriatr Soc",
+    "doi": "10.1111/j.1532-5415.2004.52454.x",
+    "verified": "2026-12-21"
+  },
+  "18948558": {
+    "firstAuthor": "Kortebein",
+    "year": "2008",
+    "title": "Functional impact of 10 days of bed rest in healthy older adults.",
+    "journal": "J Gerontol A Biol Sci Med Sci",
+    "doi": "10.1093/gerona/63.10.1076",
+    "verified": "2026-12-21"
+  },
+  "30070222": {
+    "firstAuthor": "Wijeysundera",
+    "year": "2018",
+    "title": "Assessment of functional capacity before major non-cardiac surgery: an international, prospective cohort study.",
+    "journal": "Lancet",
+    "doi": "10.1016/S0140-6736(18)31131-0",
+    "verified": "2026-12-21"
+  },
+  "31864719": {
+    "firstAuthor": "Wijeysundera",
+    "year": "2020",
+    "title": "Integration of the Duke Activity Status Index into preoperative risk evaluation: a multicentre prospective cohort study.",
+    "journal": "Br J Anaesth",
+    "doi": "10.1016/j.bja.2019.11.025",
+    "verified": "2026-12-21"
+  },
+  "20504351": {
+    "firstAuthor": "Ross",
+    "year": "2010",
+    "title": "The six minute walk test accurately estimates mean peak oxygen uptake.",
+    "journal": "BMC Pulm Med",
+    "doi": "10.1186/1471-2466-10-31",
+    "verified": "2026-12-21"
   }
 }

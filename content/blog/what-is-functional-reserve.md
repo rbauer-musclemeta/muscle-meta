@@ -133,7 +133,7 @@ You start by setting your ceiling, with the six-minute test (walk, run-walk or r
 
 If you are recovering, it applies the rule I use in clinic: keep most daily tasks at or below about 50% of your peak while you rebuild. Tasks above that line are not forbidden, but they are a cue to break the job into pieces, rest between them, or save it for a stronger week. A weekly recovery check helps you spot the push-and-pay cycle before it costs you a week.
 
-If your goal is performance, switch to the Performance setting. It turns the 50% rule off, gives you training zones, and prompts a retest every six to eight weeks so you can watch the ceiling move.
+If your goal is performance, switch to the Performance setting. It turns the 50% rule off, gives you intensity zones and target paces, and prompts a retest every six to eight weeks so you can watch the ceiling move.
 
 Your data stays in your own browser, and you can download a report to bring to your physical therapist or physician.
 

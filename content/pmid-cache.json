@@ -74,5 +74,109 @@
     "journal": "Br J Sports Med",
     "doi": "10.1136/bjsports-2024-108589",
     "verified": "2026-12-05"
+  },
+  "26039963": {
+    "firstAuthor": "Watson",
+    "year": "2015",
+    "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society.",
+    "journal": "Sleep",
+    "doi": "10.5665/sleep.4716",
+    "verified": "2026-12-08"
+  },
+  "29073412": {
+    "firstAuthor": "Hirshkowitz",
+    "year": "2015",
+    "title": "National Sleep Foundation's sleep time duration recommendations: methodology and results summary.",
+    "journal": "Sleep Health",
+    "doi": "10.1016/j.sleh.2014.12.010",
+    "verified": "2026-12-08"
+  },
+  "33400856": {
+    "firstAuthor": "Lamon",
+    "year": "2021",
+    "title": "The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment.",
+    "journal": "Physiol Rep",
+    "doi": "10.14814/phy2.14660",
+    "verified": "2026-12-08"
+  },
+  "32078168": {
+    "firstAuthor": "Saner",
+    "year": "2020",
+    "title": "The effect of sleep restriction, with or without high-intensity interval exercise, on myofibrillar protein synthesis in healthy young men.",
+    "journal": "J Physiol",
+    "doi": "10.1113/JP278828",
+    "verified": "2026-12-08"
+  },
+  "31832982": {
+    "firstAuthor": "Pourmotabbed",
+    "year": "2020",
+    "title": "Sleep duration and sarcopenia risk: a systematic review and dose-response meta-analysis.",
+    "journal": "Sleep Breath",
+    "doi": "10.1007/s11325-019-01965-6",
+    "verified": "2026-12-08"
+  },
+  "37295459": {
+    "firstAuthor": "Li",
+    "year": "2023",
+    "title": "Sleep Duration and Sarcopenia: An Updated Systematic Review and Meta-Analysis.",
+    "journal": "J Am Med Dir Assoc",
+    "doi": "10.1016/j.jamda.2023.04.032",
+    "verified": "2026-12-08"
+  },
+  "20469800": {
+    "firstAuthor": "Cappuccio",
+    "year": "2010",
+    "title": "Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies.",
+    "journal": "Sleep",
+    "doi": "10.1093/sleep/33.5.585",
+    "verified": "2026-12-08"
+  },
+  "25596964": {
+    "firstAuthor": "Kredlow",
+    "year": "2015",
+    "title": "The effects of physical activity on sleep: a meta-analytic review.",
+    "journal": "J Behav Med",
+    "doi": "10.1007/s10865-015-9617-6",
+    "verified": "2026-12-08"
+  },
+  "28919335": {
+    "firstAuthor": "Kovacevic",
+    "year": "2018",
+    "title": "The effect of resistance exercise on sleep: A systematic review of randomized controlled trials.",
+    "journal": "Sleep Med Rev",
+    "doi": "10.1016/j.smrv.2017.07.002",
+    "verified": "2026-12-08"
+  },
+  "43129172": {
+    "firstAuthor": "Hu",
+    "year": "2026",
+    "title": "A randomized controlled trial of a structured music-listening program on self-reported sleep quality among community-dwelling older adults.",
+    "journal": "Front Public Health",
+    "doi": "10.3389/fpubh.2026.1937126",
+    "verified": "2026-12-08"
+  },
+  "27136449": {
+    "firstAuthor": "Qaseem",
+    "year": "2016",
+    "title": "Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians.",
+    "journal": "Ann Intern Med",
+    "doi": "10.7326/M15-2175",
+    "verified": "2026-12-08"
+  },
+  "43138491": {
+    "firstAuthor": "Weiss",
+    "year": "2026",
+    "title": "Effectiveness of a deprescribing tool in reducing benzodiazepine receptor agonist use among older adults: a cluster-randomized trial and process evaluation in Swiss primary care (the HYPE study).",
+    "journal": "Age Ageing",
+    "doi": "10.1093/ageing/afag352",
+    "verified": "2026-12-08"
+  },
+  "39153335": {
+    "firstAuthor": "Yang",
+    "year": "2024",
+    "title": "To nap or not? Evidence from a meta-analysis of cohort studies of habitual daytime napping and health outcomes.",
+    "journal": "Sleep Med Rev",
+    "doi": "10.1016/j.smrv.2024.101989",
+    "verified": "2026-12-08"
   }
 }

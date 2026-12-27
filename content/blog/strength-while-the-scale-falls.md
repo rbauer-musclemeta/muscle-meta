@@ -41,6 +41,10 @@ references:
     citation: "Belfield AE, Korzepa M, Waddell A, Rogers LM, Quinlan JI, Breen L. A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression. Am J Clin Nutr. 2026;124(6):101542. doi:10.1016/j.ajcnut.2026.101542"
     claim: In 33 randomized trials of diet-based weight loss, higher protein kept 0.26 kg more fat-free mass than normal protein, with wide variation between trials and a smaller effect than earlier reviews. In an exploratory analysis, exercise added to this benefit in adults under 60 but not clearly in adults 60 and older. The trials did not involve GLP-1 medications.
     grade: Promising
+  - pmid: "43195105"
+    citation: "Guo Z, Guo W, Zhao Y. Incremental effects of exercise during caloric restriction on body composition and lower-limb maximal strength in middle-aged and older adults with overweight or obesity: a systematic review and meta-analysis. Front Public Health. 2026;14:1982783. doi:10.3389/fpubh.2026.1982783"
+    claim: In 37 randomized trials of adults 45 and older with overweight or obesity, adding exercise to calorie restriction kept 0.68 kg more lean mass and improved lower-limb maximal strength compared with calorie restriction alone. The strength result rests on 11 comparisons, subgroup findings were exploratory and cannot set an exercise prescription, and the trials did not involve GLP-1 medications.
+    grade: Promising
 faq:
   - q: Does losing lean mass mean I am losing skeletal muscle?
     a: Not necessarily. Lean mass is a broader category that includes skeletal muscle, organs, and water, and home scales estimate it roughly. Strength and function measures tell you more about how well your muscles perform.
@@ -64,12 +68,13 @@ Bone can change too. A December 2026 review of six randomized trials in adults w
 
 ## What the strength evidence supports
 
-The most direct evidence comes from trials of resistance training during diet-based weight loss. Four sources are worth knowing, and each has its own limits.
+The most direct evidence comes from trials of resistance training during diet-based weight loss. Five sources are worth knowing, and each has its own limits.
 
 - **Diet-based trials (25 studies):** Adding resistance exercise to a diet protected fat-free mass with moderate certainty and was linked to greater strength gains with low certainty [2]. Most participants were 18 to 65, and the trials were not designed around GLP-1 medications.
 - **A 12-week GLP-1 study (245 adults):** Those in a program with strength-focused coaching lost an adjusted 6.0% of baseline weight, compared with 3.3% in controls, and their muscle-mass percentage rose more [3]. It was not randomized, it used home scales, and some authors worked for the company that ran the program. Treat it as an encouraging signal, not proof of muscle preservation, since a rising muscle percentage can partly reflect fat falling.
 - **A one-year liraglutide trial:** Exercise combined with liraglutide improved weight-loss maintenance more than either treatment alone [4]. It tested the combination directly, but not a self-guided course like this one.
 - **A 2026 protein review (33 diet trials):** In an early look within the data, exercise added to the lean mass that higher protein kept in adults under 60. In adults 60 and older the added benefit was smaller and not clear, with a wide range of possible results [8]. That is uncertainty, not proof that training stops helping, and none of these trials used GLP-1 medications.
+- **A 2026 review of exercise while dieting (37 trials, adults 45 and older):** Adding exercise to calorie restriction kept about 1.5 pounds more lean mass and left legs stronger than dieting alone [9]. The lean mass benefit came mainly from resistance or combined training, the authors say their data can't set a specific exercise prescription, and none of these trials used GLP-1 medications.
 
 ## The five movement patterns
 

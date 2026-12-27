@@ -1,9 +1,9 @@
 ---
 title: How much sleep do adults over 45 need for muscle and recovery?
 description: Most adults over 45 do best with 7 to 8 hours of sleep. A physical therapist explains what short and long sleep do to muscle, and what to try when nights run short.
-date: 2026-12-08
+date: 2026-12-27
 updated: ''
-draft: true
+draft: false
 featured: false
 newsletter: true
 pillar: recovery-stress

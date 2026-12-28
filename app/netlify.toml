@@ -24,3 +24,18 @@
 # returned 404. Keep this entry and the devDependency together.
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# PREVIEW BRANCH ONLY: never merge `preview/course-dev`. Its branch deploy
+# talks to the development project (ikjadymjalaelkpivveh), not production, so
+# staff can import the Muscle-Metabolic Health Matrix content and test the
+# course without touching live data. Publishable key, public by design.
+[context."preview/course-dev".environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://ikjadymjalaelkpivveh.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlramFkeW1qYWxhZWxrcGl2dmVoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE0ODYxNjcsImV4cCI6MjEwNzA2MjE2N30.-iwaMxszqBj3FLSO8nZOVA3Xau3NOXpOd7MsB7emakI"
+
+# Same for the deploy preview of this branch's never-merge draft pull request.
+# This file only applies to builds of `preview/course-dev`; main's own
+# netlify.toml has no such block.
+[context.deploy-preview.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://ikjadymjalaelkpivveh.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlramFkeW1qYWxhZWxrcGl2dmVoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE0ODYxNjcsImV4cCI6MjEwNzA2MjE2N30.-iwaMxszqBj3FLSO8nZOVA3Xau3NOXpOd7MsB7emakI"

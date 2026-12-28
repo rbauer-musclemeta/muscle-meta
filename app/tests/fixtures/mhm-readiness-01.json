@@ -1,0 +1,1321 @@
+{
+  "_comment": "Hand-worked fixtures for MHM_READINESS_01 / mhm-readiness-alg-1.0.0 (docs/plans/mhm-readiness-01-spec.md). input.safety is s1-s5 and input.scored is a1, a2, m1, m2, u1, u2, r1, r2, e1, in definition order. A change to any expected value is a change to the algorithm and needs a new version.",
+  "algorithmVersion": "mhm-readiness-alg-1.0.0",
+  "fixtures": [
+    {
+      "name": "all-best",
+      "why": "Every answer at the top: Performer, low risk, all domains tie so the first two in order are the focus.",
+      "input": {
+        "age": 50,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "performer",
+          "reasons": [
+            "VOLUME_OVER_4H"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 170,
+          "low": 102,
+          "high": 119,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "all-lowest",
+      "why": "Every answer at the bottom: Foundation; chair stand and overall under 40 set moderate risk without a safety answer.",
+      "input": {
+        "age": 70,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "overall": 0,
+        "domains": {
+          "aerobic": 0,
+          "metabolic": 0,
+          "muscle": 0,
+          "recovery": 0
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "moderate",
+          "reasons": [
+            "CHAIR_STAND_NEEDS_HANDS",
+            "OVERALL_BELOW_40"
+          ],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "foundation",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_UNDER_2H"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 150,
+          "low": 90,
+          "high": 105,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "overall-37-moderate",
+      "why": "Total 10 of 27 rounds to 37, under 40: moderate. 2-4 hours a week steps down to Foundation because the brisk walk is limited.",
+      "input": {
+        "age": 60,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "overall": 37,
+        "domains": {
+          "aerobic": 50,
+          "metabolic": 33,
+          "muscle": 33,
+          "recovery": 33
+        },
+        "focusDomains": [
+          "metabolic",
+          "muscle"
+        ],
+        "focusLessons": [
+          "1.2",
+          "4.2",
+          "1.3",
+          "4.1"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "moderate",
+          "reasons": [
+            "OVERALL_BELOW_40"
+          ],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "foundation",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_2_TO_4H",
+            "BRISK_WALK_LIMITED_STEP_DOWN"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 160,
+          "low": 96,
+          "high": 112,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "overall-41-low",
+      "why": "One point more than overall-37: total 11 of 27 rounds to 41, so risk is low.",
+      "input": {
+        "age": 60,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "expected": {
+        "overall": 41,
+        "domains": {
+          "aerobic": 50,
+          "metabolic": 33,
+          "muscle": 33,
+          "recovery": 50
+        },
+        "focusDomains": [
+          "metabolic",
+          "muscle"
+        ],
+        "focusLessons": [
+          "1.2",
+          "4.2",
+          "1.3",
+          "4.1"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "foundation",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_2_TO_4H",
+            "BRISK_WALK_LIMITED_STEP_DOWN"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 160,
+          "low": 96,
+          "high": 112,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "rounding-half-up",
+      "why": "Domain sums 5, 1, 5 and 4 of 6 round to 83, 17, 83 and 67. Age 55: 165 x 0.7 = 115.5 rounds to 116 (the prototype showed 115). A shared lesson is listed once.",
+      "input": {
+        "age": 55,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          2,
+          1,
+          0,
+          3,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "expected": {
+        "overall": 63,
+        "domains": {
+          "aerobic": 83,
+          "metabolic": 17,
+          "muscle": 83,
+          "recovery": 67
+        },
+        "focusDomains": [
+          "metabolic",
+          "recovery"
+        ],
+        "focusLessons": [
+          "1.2",
+          "4.2",
+          "3.3"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "performer",
+          "reasons": [
+            "VOLUME_OVER_4H"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 165,
+          "low": 99,
+          "high": 116,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "karvonen-half-up",
+      "why": "Resting 60 at age 55: reserve 105; 60 + 63 = 123 and 60 + 73.5 = 134 (half up).",
+      "input": {
+        "age": 55,
+        "resting_hr": 60,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "expected": {
+        "overall": 67,
+        "domains": {
+          "aerobic": 67,
+          "metabolic": 67,
+          "muscle": 67,
+          "recovery": 67
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "builder",
+          "track": "builder",
+          "reasons": [
+            "VOLUME_2_TO_4H"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 165,
+          "low": 123,
+          "high": 134,
+          "method": "karvonen",
+          "restingHr": 60
+        }
+      }
+    },
+    {
+      "name": "resting-hr-101-high",
+      "why": "Resting 101 bpm is a high-risk flag: Performer answers start at Foundation and intervals are on hold. Still inside the Karvonen range.",
+      "input": {
+        "age": 50,
+        "resting_hr": 101,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": true,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "high",
+          "reasons": [
+            "RESTING_HR_ABOVE_100"
+          ],
+          "intervals": "hold"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_OVER_4H",
+            "HIGH_RISK_FOUNDATION"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 170,
+          "low": 142,
+          "high": 149,
+          "method": "karvonen",
+          "restingHr": 101
+        }
+      }
+    },
+    {
+      "name": "resting-hr-100-not-flagged",
+      "why": "Exactly 100 bpm is not above 100: no flag.",
+      "input": {
+        "age": 50,
+        "resting_hr": 100,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "performer",
+          "reasons": [
+            "VOLUME_OVER_4H"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 170,
+          "low": 142,
+          "high": 149,
+          "method": "karvonen",
+          "restingHr": 100
+        }
+      }
+    },
+    {
+      "name": "resting-hr-111-age-predicted",
+      "why": "Above the Karvonen range (35-110): flagged, and Zone 2 falls back to age-predicted.",
+      "input": {
+        "age": 50,
+        "resting_hr": 111,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": true,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "high",
+          "reasons": [
+            "RESTING_HR_ABOVE_100"
+          ],
+          "intervals": "hold"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_OVER_4H",
+            "HIGH_RISK_FOUNDATION"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 170,
+          "low": 102,
+          "high": 119,
+          "method": "age_predicted",
+          "restingHr": 111
+        }
+      }
+    },
+    {
+      "name": "resting-hr-34-age-predicted",
+      "why": "Below the Karvonen range: no flag, age-predicted Zone 2, the entered rate is kept.",
+      "input": {
+        "age": 50,
+        "resting_hr": 34,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "performer",
+          "reasons": [
+            "VOLUME_OVER_4H"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 170,
+          "low": 102,
+          "high": 119,
+          "method": "age_predicted",
+          "restingHr": 34
+        }
+      }
+    },
+    {
+      "name": "known-condition-active",
+      "why": "Known condition while active (2+ hours): moderate, intervals after clearance, Performer capped at Builder.",
+      "input": {
+        "age": 62,
+        "resting_hr": null,
+        "safety": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": true
+        },
+        "risk": {
+          "level": "moderate",
+          "reasons": [
+            "KNOWN_CONDITION_ACTIVE"
+          ],
+          "intervals": "after_clearance"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "builder",
+          "reasons": [
+            "VOLUME_OVER_4H",
+            "VIGOROUS_CLEARANCE_CAP_BUILDER"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 158,
+          "low": 95,
+          "high": 111,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "known-condition-inactive",
+      "why": "Known condition while inactive (under 2 hours): high risk. Already Foundation, so no extra track reason.",
+      "input": {
+        "age": 62,
+        "resting_hr": null,
+        "safety": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 93,
+        "domains": {
+          "aerobic": 67,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": true,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "high",
+          "reasons": [
+            "KNOWN_CONDITION_INACTIVE"
+          ],
+          "intervals": "hold"
+        },
+        "track": {
+          "calculated": "foundation",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_UNDER_2H"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 158,
+          "low": 95,
+          "high": 111,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "delayed-crash-pacing",
+      "why": "Delayed crashes: high risk through pacing, Builder starts at Foundation.",
+      "input": {
+        "age": 58,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "scored": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 96,
+        "domains": {
+          "aerobic": 83,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": true,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "high",
+          "reasons": [
+            "DELAYED_CRASHES"
+          ],
+          "intervals": "hold"
+        },
+        "track": {
+          "calculated": "builder",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_2_TO_4H",
+            "HIGH_RISK_FOUNDATION"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 162,
+          "low": 97,
+          "high": 113,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "recovering-track-kept",
+      "why": "Recovering from surgery, injury or a new diagnosis: moderate risk; the track is not changed (as in the prototype).",
+      "input": {
+        "age": 48,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 100,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": true,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "moderate",
+          "reasons": [
+            "RECOVERING"
+          ],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "performer",
+          "track": "performer",
+          "reasons": [
+            "VOLUME_OVER_4H"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 172,
+          "low": 103,
+          "high": 120,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "no-interval-experience",
+      "why": "Performer volume without interval experience: Builder.",
+      "input": {
+        "age": 52,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "expected": {
+        "overall": 93,
+        "domains": {
+          "aerobic": 100,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "builder",
+          "track": "builder",
+          "reasons": [
+            "VOLUME_OVER_4H",
+            "NO_INTERVAL_EXPERIENCE_CAP_BUILDER"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 168,
+          "low": 101,
+          "high": 118,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "brisk-walk-step-down",
+      "why": "More than 4 hours but the brisk walk needs breaks: one step down to Builder; the experience cap then does not apply.",
+      "input": {
+        "age": 52,
+        "resting_hr": null,
+        "safety": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "scored": [
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "expected": {
+        "overall": 93,
+        "domains": {
+          "aerobic": 67,
+          "metabolic": 100,
+          "muscle": 100,
+          "recovery": 100
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": false,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "low",
+          "reasons": [],
+          "intervals": "ok"
+        },
+        "track": {
+          "calculated": "builder",
+          "track": "builder",
+          "reasons": [
+            "VOLUME_OVER_4H",
+            "BRISK_WALK_LIMITED_STEP_DOWN"
+          ]
+        },
+        "personalSessionRecommended": false,
+        "zone2": {
+          "maxHr": 168,
+          "low": 101,
+          "high": 118,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "symptoms-and-fainting",
+      "why": "Two clearance answers: both reasons, in screen order.",
+      "input": {
+        "age": 66,
+        "resting_hr": null,
+        "safety": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "scored": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "expected": {
+        "overall": 67,
+        "domains": {
+          "aerobic": 67,
+          "metabolic": 67,
+          "muscle": 67,
+          "recovery": 67
+        },
+        "focusDomains": [
+          "aerobic",
+          "metabolic"
+        ],
+        "focusLessons": [
+          "2.1",
+          "2.3",
+          "1.2",
+          "4.2"
+        ],
+        "flags": {
+          "clearance": true,
+          "pacing": false,
+          "modify": false,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "high",
+          "reasons": [
+            "SYMPTOMS_WITH_ACTIVITY",
+            "FAINTING_OR_DIZZINESS"
+          ],
+          "intervals": "hold"
+        },
+        "track": {
+          "calculated": "builder",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_2_TO_4H",
+            "HIGH_RISK_FOUNDATION"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 154,
+          "low": 92,
+          "high": 108,
+          "method": "age_predicted",
+          "restingHr": null
+        }
+      }
+    },
+    {
+      "name": "everything-at-once",
+      "why": "Every safety answer yes, resting 105, low scores: all reasons in their fixed order; muscle (0) is the first focus.",
+      "input": {
+        "age": 75,
+        "resting_hr": 105,
+        "safety": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "scored": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "overall": 11,
+        "domains": {
+          "aerobic": 17,
+          "metabolic": 17,
+          "muscle": 0,
+          "recovery": 17
+        },
+        "focusDomains": [
+          "muscle",
+          "aerobic"
+        ],
+        "focusLessons": [
+          "1.3",
+          "4.1",
+          "2.1",
+          "2.3"
+        ],
+        "flags": {
+          "clearance": true,
+          "pacing": true,
+          "modify": true,
+          "vigorous": false
+        },
+        "risk": {
+          "level": "high",
+          "reasons": [
+            "SYMPTOMS_WITH_ACTIVITY",
+            "FAINTING_OR_DIZZINESS",
+            "KNOWN_CONDITION_INACTIVE",
+            "RESTING_HR_ABOVE_100",
+            "DELAYED_CRASHES",
+            "RECOVERING",
+            "CHAIR_STAND_NEEDS_HANDS",
+            "OVERALL_BELOW_40"
+          ],
+          "intervals": "hold"
+        },
+        "track": {
+          "calculated": "foundation",
+          "track": "foundation",
+          "reasons": [
+            "VOLUME_UNDER_2H"
+          ]
+        },
+        "personalSessionRecommended": true,
+        "zone2": {
+          "maxHr": 145,
+          "low": 129,
+          "high": 133,
+          "method": "karvonen",
+          "restingHr": 105
+        }
+      }
+    }
+  ]
+}

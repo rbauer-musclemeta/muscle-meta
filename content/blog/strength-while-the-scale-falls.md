@@ -2,7 +2,7 @@
 title: How can adults over 45 build strength while losing weight on a GLP-1?
 description: Weight loss on a GLP-1 changes more than the scale. Here is how adults over 45 can train for strength and function, what to track, and when to call a clinician.
 date: 2026-12-05
-draft: true
+draft: false
 featured: false
 newsletter: true
 pillar: exercise-mobility

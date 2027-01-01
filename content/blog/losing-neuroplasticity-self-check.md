@@ -3,15 +3,15 @@ title: How do I know if I am losing neuroplasticity? 10 self-check questions
 description: Ten plain questions a physical therapist uses to spot whether your brain is slipping or still adapting after 50, plus what to practice next.
 date: 2026-12-05
 updated: ''
-draft: true
+draft: false
 featured: true
 newsletter: true
 pillar: balance-brain-health
 categories:
   - P4-C12
   - P4-C11
-image: ''
-image_alt: ''
+image: /assets/blog/older-couple-warrior-pose.webp
+image_alt: An older woman and man hold a warrior yoga pose side by side on mats in a gym with resistance bands on the wall.
 related_tool: null
 keywords:
   - how do I know if I am losing neuroplasticity
@@ -128,4 +128,4 @@ The strength, aerobic, and sleep targets come from general adult health guidelin
 
 The Brain Adaptation Readiness Check is a short self-check across the four Muscle-Meta pillars that shows you where to start.
 
-**PLACEHOLDER (remove before publishing):** "Take the free Readiness Check" button goes here once the check has a live page.
+<p class="mm-article-cta"><a class="mmm-btn mmm-btn-primary" href="/tools/brain-readiness-check/">Take the free Readiness Check</a></p>

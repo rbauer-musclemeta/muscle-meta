@@ -255,7 +255,7 @@ function newsletterBlock(slug) {
           <p class="micro" style="margin-top:var(--s-2)">New articles and clinical notes on staying strong after 50, every claim graded. Unsubscribe any time.</p>
           <p class="status"></p>
         </div>
-        <form data-tag="src-blog-${esc(slug)}">
+        <form data-kit-form="10430623" data-tag="src-blog-${esc(slug)}">
           <input type="email" placeholder="you@example.com" aria-label="Email address" required>
           <button type="submit" class="mmm-btn mmm-btn-primary">Subscribe</button>
         </form>
